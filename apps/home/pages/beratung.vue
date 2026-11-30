@@ -9,6 +9,7 @@
         :product-ref="productRef"
         :domain-code="domainCode"
         :title="titleParam"
+        :ticket-id="ticketId"
       />
     </NuxtLayout>
   </div>
@@ -79,6 +80,10 @@ const domainCode = route.query.domain as string | undefined
 // Parse title override from URL
 // Example: ?title=Vertiefung
 const titleParam = route.query.title as string | undefined
+
+// Parse ticket_id from URL
+// Example: ?ticket_id=MU-12345
+const ticketId = route.query.ticket_id as string | undefined
 
 // Parse navigation highlight from URL  
 // Example: ?navHighlight=/ausbildung-theaterpaedagogik/vertiefung

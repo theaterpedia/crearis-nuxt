@@ -513,6 +513,13 @@ const props = defineProps({
     type: String,
     default: undefined,
   },
+  /**
+   * Ticket ID for consulting booking (from URL param)
+   */
+  ticketId: {
+    type: String,
+    default: undefined,
+  },
 })
 
 // Computed page title (override or from preset)
@@ -531,6 +538,7 @@ const consulting = useConsultingSlots({
   selections: props.selections,
   productRef: props.productRef,
   domainCode: props.domainCode,
+  ticketId: props.ticketId,
 })
 
 // Stepper configuration

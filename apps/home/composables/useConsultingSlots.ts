@@ -262,6 +262,7 @@ export function useConsultingSlots(options: {
   selections?: CategorySelectionInput[]
   productRef?: string
   domainCode?: string
+  ticketId?: string
 } = {}) {
   // Resolve preset with default
   const preset = options.preset || 'default'
@@ -486,6 +487,7 @@ export function useConsultingSlots(options: {
       allowCancellation: state.allowCancellation || undefined,
       productSlug: state.productRef || undefined,
       domainCode: domainCode,
+      ticketId: options.ticketId || undefined,
     }
     
     try {
