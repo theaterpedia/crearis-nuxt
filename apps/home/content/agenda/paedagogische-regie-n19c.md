@@ -1,10 +1,10 @@
 ---
 navigation: false
 shortcode: n19c
-# ENTWURF (Institutsleitung 2026-12-01): publish: draft = in keiner Liste; sku: ENTWURF = Buchungssperre
-# (productRef für /details?src=…). Beide Zeilen erst bei Freigabe entfernen.
+# ENTWURF (Institutsleitung 2026-12-01): publish: draft = in keiner Liste; domainCode: entwurf = Buchungssperre
+# (Odoo lehnt einen unbekannten domain_code vor jedem Schreibvorgang ab). Beide Zeilen erst bei Freigabe entfernen.
 publish: draft
-sku: ENTWURF
+domainCode: entwurf
 heading: "**Pädagogische Regie** Nürnberg/Fürth MAI - DEZ 2028 // Modul C (C1–C8)"
 date_start: 2028-05-20
 date_end: 2028-12-10

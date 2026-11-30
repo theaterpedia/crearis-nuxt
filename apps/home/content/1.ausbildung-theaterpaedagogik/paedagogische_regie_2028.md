@@ -38,7 +38,7 @@ image:
 
 ## **Offene Punkte** zur Abstimmung
 
-1. **Parken oder bewerben?** Zum Bewerben werden in beiden Kursdateien `publish: draft` und `sku: ENTWURF` entfernt, der Buchungsweg in Odoo geklärt (Produkt für C1–C8) und die Seite verlinkt.
+1. **Parken oder bewerben?** Zum Bewerben werden in beiden Kursdateien `publish: draft` und `domainCode: entwurf` entfernt, der Buchungsweg in Odoo geklärt (Produkt für C1–C8) und die Seite verlinkt.
 2. **Konditionen 2028:** Preis für das Paket C1–C8, Frühbucher-Frist, Storno. Zum Vergleich 2026: 8 Raten × € 220 = € 1.760, Frühbucher 6 Raten = € 1.320.
 3. **Die weiteren Optionen C1–C4 und C5–C8:** Konditionen und Darstellung (eigene Seiten oder Tabs?).
 4. **Förderung:** KOMPASS bzw. AZAV für 2028 erwähnen oder nicht?
