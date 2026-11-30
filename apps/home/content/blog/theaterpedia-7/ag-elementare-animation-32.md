@@ -11,7 +11,6 @@ creators:
 related:
   events:
     - ld_43
-    - lb_44
 date: 2026-04-09
 blog: Theaterpedia
 toc: h2

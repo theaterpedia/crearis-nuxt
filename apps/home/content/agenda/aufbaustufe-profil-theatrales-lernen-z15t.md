@@ -194,8 +194,7 @@ items:
     events:
       - key: e1_1
         label: E1
-      - key: e2_69
-        label: E2
+      - label: E2
     ctype: lines
     shortcode: E1
     title: "==& E2== Modelle der Szenischen Themenarbeit **Vertiefung**"
@@ -245,63 +244,10 @@ items:
     schedule: |
       7 Online-Einheiten
     instructors: Hans Dönitz, Rosalin Hertrich  
-  x1_theaterpedia-konferenz:
-    meta:
-      source: x1_45
-    ctype: event
-    shortcode: X1
-    title: "digitale Vernetzung Theaterpädagogik Bayern **Theaterpedia-Konferenz**"
-    tag: "13. NOV 14:00 – 15. NOV 15:00 · München"
-    image:
-      url: https://res.cloudinary.com/little-papillon/image/upload/t_slide/pedia_ipsum/core/theaterpedia.jpg
-      caption: Theaterpedia-Konferenz — Open Space
-    body: |
-      Eine Open-Space-Konferenz:
-      - Jahrestreffen der Internet-Plattform „theaterpedia.org" zur Regional-Vernetzung Theaterpädagogik in Bayern
-      - Gründung von Themengruppen zu theaterpedia
-      - Hackathon (Du startest Deine Website)<br>Ausgerichtet von Theaterpedia (e.V. in Gründung), unterstützt von DAS Ei — Theaterpädagogisches Institut Bayern e.V.
-    date_start: "2026-11-13T14:00"
-    date_end: "2026-11-15T15:00"
-    location: |
-      CVJM-Hotel
-      Landwehrstraße 13, 8336 München
-    schedule: |
-      FR 14:00-21:30
-      SA 09:00-18:00
-      SO 09:00-15:00
-    instructors: Hans Dönitz
-  t1_profilkolloquium:
-    meta:
-      source: t1_89
-    ctype: event
-    shortcode: T1
-    title: "mit Cornelia Jung das Theatrale Lernen entdecken **Profilkolloquium**"
-    tag: "19. FEB 19:00 – 21. FEB 15:00 · Nürnberg/Fürth"
-    image:
-      url: https://res.cloudinary.com/little-papillon/image/upload/c_crop,g_face,h_700,w_700,x_200,y_100/c_scale,w_180/v1594666968/dasei/connie_kreuz_viixau.jpg
-      caption: Zielgruppenorientierte Theaterpädagogik
-    body: |
-      Theatrale Lernprozesse eröffnen Räume für Perspektivwechsel, Rollenübernahme und kritische Reflexion. Das Profil vermittelt dir, wie du Theater als Methode für Schule, Bildung und soziale Arbeit einsetzt.<br>Anhand ausgewählter Literatur diskutieren wir Grundbegriffe des Theatralen Lernens und setzen uns damit auseinander wie Theaterpädagogik für den Einsatz mit spezifischen Zielgruppen konkretisiert werden kann. 
-      
-      Cornelia Jung coacht strukturiert und pragmatisch. Im Kurs schlägt sie die Brücke von Theatralem Lernverständnis zu Ansätzen aus der Humanpsychologie. 
-    date_start: "2027-02-19T19:00"
-    date_end: "2027-02-21T15:00"
-    ue: 21
-    location: |
-      Tanzerei
-      Kaiserstr. 177
-      90763 Nürnberg/Fürth
-    schedule: |
-      FR 19:00-21:30
-      SA 09:00-18:00
-      SO 09:00-15:00
-    instructors: Cornelia Jung
   praxisprojekte:
     events:
-      - key: ta_67
-        label: TA
-      - key: tb_68
-        label: TB
+      - label: TA
+      - label: TB
     ctype: lines
     shortcode: TA
     title: "==& TB== Profilprojekt 1: Animative Regie **Praxisprojekte Grundschule**"
@@ -341,10 +287,8 @@ items:
       (Weitere folgen)
   k2k4_theorie_und_didaktik:
     events:
-      - key: k2_72
-        label: K2
-      - key: k4_75
-        label: K4
+      - label: K2
+      - label: K4
     ctype: lines
     shortcode: K2
     title: "==& K4== Zwischen Geschichte, Theorie und Didaktik **Theaterpädagogik neu denken**"
@@ -361,10 +305,8 @@ items:
     instructors: Hans Dönitz
   k3k6k5_management:
     events:
-      - key: k3_74
-        label: K3
-      - key: k6_84
-        label: K6
+      - label: K3
+      - label: K6
       - label: K5
     meta:
       locked: true
@@ -405,8 +347,7 @@ items:
     instructors: Begleitung durch Profilteam
   p3p5_abschlussarbeit_theoriepruefung:
     events:
-      - key: p3_76
-        label: P3
+      - label: P3
     meta:
       locked: true
     ctype: lines

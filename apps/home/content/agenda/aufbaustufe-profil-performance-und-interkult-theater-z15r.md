@@ -199,8 +199,7 @@ items:
     events:
       - key: e1_1
         label: E1
-      - key: e2_69
-        label: E2
+      - label: E2
     ctype: lines
     shortcode: E1
     title: "==& E2== Modelle der Szenischen Themenarbeit **Vertiefung**"
@@ -250,88 +249,9 @@ items:
     schedule: |
       7 Online-Einheiten
     instructors: Hans Dönitz, Rosalin Hertrich
-  x1_theaterpedia-konferenz:
-    meta:
-      source: x1_45
-    ctype: event
-    shortcode: X1
-    title: "digitale Vernetzung Theaterpädagogik Bayern **Theaterpedia-Konferenz**"
-    tag: "13. NOV 14:00 – 15. NOV 15:00 · München"
-    image:
-      url: https://res.cloudinary.com/little-papillon/image/upload/t_slide/pedia_ipsum/core/theaterpedia.jpg
-      caption: Theaterpedia-Konferenz — Open Space
-    body: |
-      Eine Open-Space-Konferenz:
-      - Jahrestreffen der Internet-Plattform „theaterpedia.org" zur Regional-Vernetzung Theaterpädagogik in Bayern
-      - Gründung von Themengruppen zu theaterpedia
-      - Hackathon (Du startest Deine Website)<br>Ausgerichtet von Theaterpedia (e.V. in Gründung), unterstützt von DAS Ei — Theaterpädagogisches Institut Bayern e.V.
-    date_start: "2026-11-13T14:00"
-    date_end: "2026-11-15T15:00"
-    location: |
-      CVJM-Hotel
-      Landwehrstraße 13, 8336 München
-    schedule: |
-      FR 14:00-21:30
-      SA 09:00-18:00
-      SO 09:00-15:00
-    instructors: Hans Dönitz
-  r1_profilkolloquium:
-    meta:
-      source: r1_80
-    ctype: event
-    shortcode: R1
-    title: "Performance-Diskurse: Verkörperung, Diversität, Habitus **Profilkolloquium**"
-    tag: "19. FEB 19:00 – 21. FEB 15:00 · München"
-    image:
-      url: https://res.cloudinary.com/little-papillon/image/upload/c_fill,w_400,h_400,g_auto,q_auto,f_auto/dasei/profil_performance_spx8p8.jpg
-      caption: Performance & Interkulturelles Theater
-    body: |
-      Erste Theorieimpulse verorten die Theaterpraxis in Diskursen rund um Gender-, Identitäts- und Machtfragen. Auch das Verhältnis von Kunst und Alltag in der Theaterpädagogik wird zum zentralen Thema. Anhand ausgewählter Texte diskutieren wir Grundbegriffe: kultur, theater, aufführung, performance — vertieft durch feministische Lektüren und den Blick auf kulturelle Bildung als gesellschaftliche Praxis.<br>Applied Theatre, Postcolonial Studies und erweiterte disziplinäre Perspektiven erweitern das Feld. Das Profilkolloquium ist keine reine Textarbeit — es verbindet szenische Erprobung mit theoretischer Reflexion, sodass die Diskurse erfahrbar werden. 
-      
-      Rosalin Hertrich erschließt die Performance-Diskurse an der Schnittstelle von kritischer Theorie und künstlerischer Praxis. Ihr Coaching-Ansatz verbindet intellektuelle Schärfe mit praktischer Erprobung — sie fordert heraus und begleitet zugleich. Im Kurs schlägt sie die Brücke von Habitus-Theorie und De-Mechanisierung zu konkreten Inszenierungs-Impulsen. Diversität, Verkörperung und politische Ästhetik sind ihre zentralen Bezugspunkte.
-    date_start: "2027-02-19T19:00"
-    date_end: "2027-02-21T15:00"
-    ue: 21
-    location: |
-      München
-      Schwanthalerstr. 80, 80336 München
-    schedule: |
-      FR 19:00-21:30
-      SA 09:00-18:00
-      SO 09:00-15:00
-    instructors: Rosalin Hertrich
-  rd_verkoerperungen:
-    meta:
-      source: rd_93
-    ctype: event
-    shortcode: RD
-    title: "Zwischen Butoh und Embodiment **Verkörperungen**"
-    tag: "4. JUN 19:00 – 6. JUN 15:00 · Nürnberg/Fürth"
-    image:
-      url: https://res.cloudinary.com/little-papillon/image/upload/c_fill,w_400,h_400,g_auto,q_auto,f_auto/dasei/sitespecific_cikgww.jpg
-      caption: Verkörperungen — Performance-Praxis
-    body: |
-      In der Performance Kunst sind körperliche Grenzerfahrungen zentral. Wir begeben uns auf die Spurensuche unserer Existenz und unserer Sehnsucht nach unserer Einbettung in die materielle Welt, in der wir leben.
-
-      Butoh, Embodiment-Praxis und zeitgenössische Performance-Formate bilden den Rahmen für dieses Wochenende. Du erforschst, wie der Körper zum Medium wird — nicht als Instrument, das du steuerst, sondern als Feld, das dich überrascht. Die Arbeit pendelt zwischen Reduktion und Intensität: minimale Bewegung, maximale Präsenz. Wo hört Tanz auf, wo beginnt Performance? Was geschieht, wenn wir den Körper nicht als Werkzeug begreifen, sondern als Ort der Erkenntnis?
-
-      Rosalin Hertrich verbindet theoretische Vertiefung mit körperlicher Praxis. Das Wochenende ist sowohl Laboratorium als auch Reflexionsraum — ein Format, das den gesamten Profilverlauf grundiert. Die Fragen, die hier aufgeworfen werden, tragen bis in die Abschlussarbeit.
-    date_start: "2027-06-04T19:00"
-    date_end: "2027-06-06T15:00"
-    ue: 21
-    location: |
-      Tanzerei
-      Kaiserstr. 177
-      90763 Nürnberg/Fürth
-    schedule: |
-      FR 19:00-21:30
-      SA 09:00-18:00
-      SO 09:00-15:00
-    instructors: Rosalin Hertrich
   h1h2h3_physisches_theater:
     events:
-      - key: h1_73
-        label: H1
+      - label: H1
       - key: h2_19
         label: H2
       - label: H3
@@ -375,10 +295,8 @@ items:
       (Weitere folgen)
   k2k4_theorie_und_didaktik:
     events:
-      - key: k2_72
-        label: K2
-      - key: k4_75
-        label: K4
+      - label: K2
+      - label: K4
     ctype: lines
     shortcode: K2
     title: "==& K4== Zwischen Geschichte, Theorie und Didaktik **Theaterpädagogik neu denken**"
@@ -395,10 +313,8 @@ items:
     instructors: Hans Dönitz
   k3k6k5_management:
     events:
-      - key: k3_74
-        label: K3
-      - key: k6_84
-        label: K6
+      - label: K3
+      - label: K6
       - label: K5
     meta:
       locked: true
@@ -465,8 +381,7 @@ items:
     instructors: Begleitung durch Profilteam
   p3p5_abschlussarbeit_theoriepruefung:
     events:
-      - key: p3_76
-        label: P3
+      - label: P3
     meta:
       locked: true
     ctype: lines

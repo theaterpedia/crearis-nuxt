@@ -150,7 +150,7 @@ items:
     meta:
       locked: true
     summary:
-      events: [e1_1, e2_69]
+      events: [e1_1]
       duration: "5 Monate"
       ue: 160
     ctype: slide_2cols
@@ -234,25 +234,6 @@ items:
     schedule: |
       auf Anfrage
     instructors: Hans Dönitz, Rosalin Hertrich
-  e2_bewegung:
-    meta:
-      source: e2_69
-    ctype: event
-    shortcode: E2
-    title: "Workshop- & Kursformat **Offene Themen – offene Gruppen?**"
-    tag: "6. JAN 13:00 – 10. JAN 16:00  München" 
-    image:
-      url: https://res.cloudinary.com/little-papillon/image/upload/c_fill,w_400,h_400,g_auto,q_auto,f_auto/dasei/E2_Soziometrie.jpg
-      caption: Soziometrische Aufstellung
-    body: |
-      Kursteilnehmende übernehmen Anleitungen im Kurs- und Workshopformat und erhalten Feedback. Dies dient dem Wissenstransfer von Theorie und Praxis. Praktische Einheiten demonstrieren die Tiefendimensionen des Lernens / Anwendung von Soziometrie, bewegter Themenarbeit und 3-Spalten-Didaktik.
-    date_start: 2027-01-07
-    date_end: 2027-01-11
-    location: |
-      München (Seminarraum TBD)
-    schedule: |
-      MI-SO 09:00-17:00 (5 Tage)
-    instructors: Hans Dönitz, Rosalin Hertrich
   k1_didaktik_und_theorie_teil2:
     meta:
       locked: true
@@ -274,25 +255,6 @@ items:
     schedule: |
       7 Online-Einheiten
     instructors: Hans Dönitz, Rosalin Hertrich 
-  e2_soziometrie:
-    inherits: e2_bewegung
-    timeline: false
-    ctype: event
-    shortcode: E2
-    title: "Soziometrische Verfahren **Transfer & Methodik**"
-    tag: E2 · „Offene Themen – offene Gruppen?" · 5 Tage
-    image:
-      url: https://res.cloudinary.com/little-papillon/image/upload/c_fill,w_400,h_400,g_auto,q_auto,f_auto/dasei/E2_Soziometrie.jpg
-      caption: Soziometrische Verfahren
-    body: |
-      Wo stehst du? Soziometrische Verfahren machen die Gruppe sichtbar: Positionen abfragen, Unterschiede zeigen, ins Gespräch kommen. E2 bringt dir die Werkzeuge für deine eigene Praxis.
-    date_start: 2027-01-07T09:00
-    date_end: 2027-01-11T17:00
-    location: |
-      München
-    schedule: |
-      Workshop- und Kursformate
-    instructors: Hans Dönitz, Rosalin Hertrich
   erweiterung:
     meta:
       locked: true

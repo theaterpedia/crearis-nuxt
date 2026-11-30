@@ -2,12 +2,12 @@
 navigation: false
 navigation_highlight: /ausbildung-theaterpaedagogik/einstiege
 shortcode: m18w
-heading: "**Einstiege ins Theaterspiel** München 28.6 - 1.12.2026 // Tageskursverlauf"
-date_start: 2026-06-28
-end: 2026-12-01
+heading: "**Einstiege ins Theaterspiel** München 13.6 - 7.12.2027 // Tageskursverlauf"
+date_start: 2027-06-13
+end: 2027-12-07
 ctype: course
 tag: course
-description: Weiterbildung Theaterpädagogik - Kurs M18W München 28.6 - 1.12.2026 // Tageskursverlauf München
+description: Weiterbildung Theaterpädagogik - Kurs M18W München 13.6 - 7.12.2027 // Tageskursverlauf München
 title: Einstiege ins Theaterspiel
 cssclasses:
   - course
@@ -94,13 +94,13 @@ product:
   ## 6 Kurseinheiten
   In prägnanten Einheiten erlebst Du beide Wege, verstehst die Zusammenhänge und leitest selber an: Du lernst die Methoden, die Leitungshaltung und typische Abläufe.
  footer: |
-  ## JUN - DEZ 2026 // München **Einstiege ins Theaterspiel**
+  ## JUN - DEZ 2027 // München **Einstiege ins Theaterspiel**
 items: 
  course_summary:
   meta:
    locked: true
   summary:
-   events: [aa_59, a0_48, a4_29, a5_30, a1_40, a2_36, a3_31]
+   events: [aa_65, a0_132, a4_110, a5_115, a1_145, a2_131, a3_120]
    duration: "9 Monate"
    ue: 120
   ctype: slide_2cols
@@ -117,12 +117,12 @@ items:
     - **A1** Am Anfang war der Kreis
     - **A2** Die Bühne kommt von selbst
     - **A3** Wege entstehen beim Gehen
- aa_59:
+ aa_65:
   meta:
-   updated: 2026-05-28
+   updated: 2026-11-30
   ctype: event
   shortcode: aa
-  tag: Do., 18.6. 18:00-20:00 online
+  tag: Do., 7.1. 18:00-20:00 online
   title: Kursinfo **Online-Teaser Einstiege ins Theaterspiel**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/c_crop,g_north,h_1200,w_1200,x_50,y_140/v1775638865/dasei/hans_kontakt.jpg
@@ -130,17 +130,17 @@ items:
   body: |
    Du erwägst schon länger in die Theaterpädagogik einzusteigen? Du suchst nach qualifizierter Ausbildung in diesem Bereich? Vielleicht bist du bereits fest entschlossen, bei DAS Ei zu starten? 
    Dann melde dich an zum unverbindlichen Online-Teaser!
-  date_start: "2026-06-18T18:00"
-  date_end: "2026-06-18T20:00"
+  date_start: "2027-01-07T18:00"
+  date_end: "2027-01-07T20:00"
   location: online (MS Teams, Link wird rechtzeitig zugeschickt)
   schedule: "DO 18:00-20:00 _online_"
   instructors: Hans Dönitz
- a0_48:
+ a0_132:
   meta:
-   updated: 2026-04-09
+   updated: 2026-11-30
   ctype: event
   shortcode: a0
-  tag: So., 14.6. ganztags + 1 Abend online
+  tag: So., 13.6. ganztags + 1 Abend online
   title: Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/v1676101506/dasei/700_dasei2022_I8A7903_cvtigl.jpg
@@ -150,107 +150,107 @@ items:
    - Einstiege ins Theaterspiel (Modul A)
    - Szenische Themenarbeit (Modul B)
    - Pädagogische Regie (Modul C)
-  date_start: "2026-06-14T09:00"
-  date_end: "2026-06-14T18:00"
+  date_start: "2027-06-13T09:30"
+  date_end: "2027-06-13T18:30"
   location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 _online_
-   SO 09:00-18:00
+   SO 09:30-18:30
   instructors: Cornelia Jung
- a4_29:
+ a4_110:
   meta:
-   updated: 2026-04-06
+   updated: 2026-11-30
   ctype: event
   shortcode: a4
-  tag: So., 28.6. ganztags + 2 Abende online
+  tag: So., 27.6. ganztags + 2 Abende online
   title: Präsentation einer Geschichte **Szenische Lesung**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400//v1676102664/dasei/einstiege.jpg
    caption: Theaterpädagogik A4
   body: |
    Du erarbeitest dir spezifische Techniken, die es dir ermöglichen, unmittelbar in verschiedene Rollen zu schlüpfen. Für das teilnehmende Publikum bringst du auf diese Weise die Magie einer Geschichte zum Vorschein und interagierst als Animationsfigur. Die durch sie vermittelten Erlebnissen, können zum Auftakt eines Theaterstücks werden.
-  date_start: "2026-06-28T09:30"
-  date_end: "2026-06-28T18:30"
-  location: "Schwanthalerstr. 80, 80336 München"
+  date_start: "2027-06-27T09:30"
+  date_end: "2027-06-27T18:30"
+  location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 online
    SO 09:30-18:30
    DI 18:00-21:00 online
   instructors: Cornelia Jung
- a5_30:
+ a5_115:
   meta:
-   updated: 2026-04-06
+   updated: 2026-11-30
   ctype: event
   shortcode: a5
-  tag: So., 26.7. ganztags + 2 Abende online
+  tag: So., 18.7. ganztags + 2 Abende online
   title: Stückentwicklung basierend auf Mitspieltheater **Figurenkarussell**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400//v1676100144/dasei/figurenkarussell.jpg
    caption: Theaterpädagogik A5
   body: |
    Mithilfe des Figurenkarussells animierst du das teilnehmende Publikum aktiv in das Bühnengeschehen einzusteigen. Mühelos und ohne Umschweife gelingt es so, Zuschauende zu Mitspielenden zu machen. Wurde eine Rolle von einem oder mehreren Teilnehmenden übernommen, dreht sich das Figurenkarussell zur nächsten Figur.
-  date_start: "2026-07-26T09:30"
-  date_end: "2026-07-26T18:30"
+  date_start: "2027-07-18T09:30"
+  date_end: "2027-07-18T18:30"
   location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 online
    SO 09:30-18:30
    DI 18:00-21:00 online
   instructors: Cornelia Jung
- a1_40:
+ a1_145:
   meta:
-   updated: 2026-04-06
+   updated: 2026-11-30
   ctype: event
   shortcode: a1
-  tag: So., 11.10. ganztags + 2 Abende online
+  tag: So., 10.10. ganztags + 2 Abende online
   title: Einführung in die Kreisanimation **Am Anfang war der Kreis**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400/v1594788813/dasei/am_anfang_war_der_kreis_s9qh5y.jpg
    caption: Theaterpädagogik Kreisanimation
   body: |
    Den Einstieg in die elementare Animation bilden die Kreisspiele. Hier kommen Grundregeln und -phänomene von interaktivem Spiel sehr deutlich zum Vorschein. Zunächst beschäftigen wir uns mit den einfachen und offensichtlichen Impulsen entlang der Kreisbahn und quer durch die Kreismitte und lernen dann, zahlreiche Grundanforderungen des Theaterspiels im Kreisspiel zu trainieren.
-  date_start: "2026-10-11T09:30"
-  date_end: "2026-10-11T18:30"
+  date_start: "2027-10-10T09:30"
+  date_end: "2027-10-10T18:30"
   location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 online
    SO 09:30-18:30
    DI 18:00-21:00 online
   instructors: Hans Dönitz
- a2_36:
+ a2_131:
   meta:
-   updated: 2026-04-06
+   updated: 2026-11-30
   ctype: event
   shortcode: a2
-  tag: So., 25.10. ganztags + 2 Abende online
+  tag: So., 24.10. ganztags + 2 Abende online
   title: Arbeiten mit dem Zwei-Kreise-Modell **Die Bühne kommt von selbst**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400/v1676100503/dasei/377_dasei2022_I8A6515_p6aee7.jpg
    caption: Foto die Bühne kommt von selbst
   body: |
    Wenn Du gelernt hast, die Interaktion der Gruppe im Kreis freizusetzen, entstehen fast von selbst Bühnenmomente. Mit dem Zwei-Kreise-Modell lernst Du diese Momente gezielt zu gestalten und verbindest das Theaterpotential einfacher Animationen zu einem bühnenreifen Setting. Der Kreis öffnet sich zum Halbkreis und gibt in der Mitte eine Spielfläche frei.
-  date_start: "2026-10-25T09:30"
-  date_end: "2026-10-25T18:30"
+  date_start: "2027-10-24T09:30"
+  date_end: "2027-10-24T18:30"
   location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 online
    SO 09:30-18:30
    DI 18:00-21:00 online
   instructors: Hans Dönitz
- a3_31:
+ a3_120:
   meta:
-   updated: 2026-04-06
+   updated: 2026-11-30
   ctype: event
   shortcode: a3
-  tag: Sa., 28.11. bis So., 29.11 + 2 Abende online
+  tag: Sa., 4.12. bis So., 5.12. + 2 Abende online
   title: Raumlauf-Animation und Impro-Training **Wege entstehen beim Gehen**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400//v1676101054/dasei/wege_entstehen_beim_gehen.jpg
    caption: Theaterpädagogik A3
   body: |
    Nichts kann das Ganz-Auf-Sicht-Gestellt-Sein der Bühnensituation besser vorwegnehmen, als ein einfacher Raumlauf - Jene Übung, in der sich Teilnehmer mit einem konkreten Geh-Auftrag kreuz und quer durch den Raum bewegen. Ein gründliches Verstehen des Geschehens ist nicht nur hilfreich, um den Raumlauf ordentlich anleiten zu können, sondern eröffnet immer neue Einblicke auf das Agieren im Bühnenraum.
-  date_start: "2026-11-28T09:15"
-  date_end: "2026-11-29T15:00"
+  date_start: "2027-12-04T09:15"
+  date_end: "2027-12-05T15:00"
   location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 online
