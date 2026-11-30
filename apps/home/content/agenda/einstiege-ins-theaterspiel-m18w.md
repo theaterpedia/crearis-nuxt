@@ -52,7 +52,7 @@ consulting:
         - Stornierung
         - Ratenzahlung
         - label: Fördermöglichkeiten
-          url: /blog/aktuelles/foerdermoeglichkeiten-29
+          url: /blog/aktuelles-4/foerdermoeglichkeiten-29
     - key: prerequisites
       label: Voraussetzungen
       teaser: Keine Vorerfahrung nötig — alle Praxisfelder willkommen.

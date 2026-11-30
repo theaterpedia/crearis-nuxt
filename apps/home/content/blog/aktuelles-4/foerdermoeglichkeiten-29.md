@@ -33,13 +33,13 @@ Für **Solo-Selbstständige** bieten wir Unterstützung bei der KOMPASS-Förderu
 - Modul C: Pädagogische Regie (ab Juni 2026)
 - Vertiefung / Modul E (ab September 2026)
 
-➡️ Details: https://dasei.eu/blog/aktuelles/dasei-unterstuetzt-kompass-foerderung-27
+➡️ Details: https://dasei.eu/blog/aktuelles-4/dasei-unterstuetzt-kompass-foerderung-27
 
 ### Bildungsgutschein (in Prüfung)
 
 Wir prüfen derzeit die **AZAV-Akkreditierung**, um Kurse ab September/Oktober 2026 über den Bildungsgutschein förderfähig zu machen.
 
-➡️ Details: https://dasei.eu/blog/aktuelles/dasei-prueft-azav-akkreditierung-28
+➡️ Details: https://dasei.eu/blog/aktuelles-4/dasei-prueft-azav-akkreditierung-28
 
 ---
 

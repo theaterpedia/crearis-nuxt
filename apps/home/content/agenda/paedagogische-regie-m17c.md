@@ -83,9 +83,9 @@ consulting:
         - Stornierung
         - Härtefall-Regelung
         - label: KOMPASS-Förderung (Solo-Selbstständige)
-          url: /blog/aktuelles/dasei-unterstuetzt-kompass-foerderung-27
+          url: /blog/aktuelles-4/dasei-unterstuetzt-kompass-foerderung-27
         - label: Fördermöglichkeiten Überblick
-          url: /blog/aktuelles/foerdermoeglichkeiten-29
+          url: /blog/aktuelles-4/foerdermoeglichkeiten-29
     - key: schedules
       label: Termine & Ablauf
       teaser: "Zwei Produktionszyklen über 7 Monate (JUN–DEZ 2026). Episch-dramatisches Modell (C1–C4) mit Aufführung in der Kofferfabrik Fürth. Performativ-postdramatisches Modell (C5–C8) mit szenischer Collage. Intensive Arbeitsphasen am Wochenende, ca. 200 UE gesamt."

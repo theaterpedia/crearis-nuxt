@@ -100,9 +100,9 @@ consulting:
         - Zahlungsplan
         - Härtefall
         - label: KOMPASS-Förderung (Solo-Selbstständige)
-          url: /blog/aktuelles/dasei-unterstuetzt-kompass-foerderung-27
+          url: /blog/aktuelles-4/dasei-unterstuetzt-kompass-foerderung-27
         - label: Fördermöglichkeiten Überblick
-          url: /blog/aktuelles/foerdermoeglichkeiten-29
+          url: /blog/aktuelles-4/foerdermoeglichkeiten-29
     - key: prerequisites
       overline: Zulassung & Anerkennung
       label: Zulassung & Quereinstieg
