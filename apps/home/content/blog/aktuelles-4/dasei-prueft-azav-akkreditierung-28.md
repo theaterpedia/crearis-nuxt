@@ -1,7 +1,7 @@
 ---
 id: 28
-heading: "**DASEi prüft AZAV-Akkreditierung** Berechtigung für Bildungsgutschein ab September 2026..."
-description: DASEi prüft die Beantragung der AZAV-Akkreditierung für Kurse ab September/Oktober 2026.
+heading: "**DASEi prüft AZAV-Akkreditierung** Update: Antrag frühestens Februar 2027"
+description: DASEi plant die AZAV-Akkreditierung — Antragstellung frühestens Februar 2027.
 title: DASEi prüft AZAV-Akkreditierung
 cssclasses:
   - blogpost
@@ -17,11 +17,13 @@ hero:
   img_tmp_align_y: left
   content_y: top 
 ---
-> [!data-hero] ## **DASEi prüft AZAV-Akkreditierung** Berechtigung für Bildungsgutschein ab September 2026...
+> [!data-hero] ## **DASEi prüft AZAV-Akkreditierung** Update: Antrag frühestens Februar 2027
 > 
 > ![DASEi AZAV-Akkreditierung](https://res.cloudinary.com/little-papillon/image/upload/c_fill,w_920,h_518,ar_16:9,g_auto/v1676759847/dasei/aus0_home1.jpg)
 
 <!-- PUBLISH-FROM-HERE -->
+
+> **Update November 2026:** Die AZAV-Akkreditierung ist weiter geplant. Der Termin der Antragstellung steht noch nicht fest — frühestens Februar 2027. Die Zeitplanung weiter unten ist damit überholt.
 
 DASEi prüft derzeit, ob wir die **AZAV-Akkreditierung** (Akkreditierungs- und Zulassungsverordnung Arbeitsförderung) beantragen werden. Falls ja, wird der Antrag **bis Ende Mai 2026** eingereicht.
 

@@ -8,6 +8,7 @@ cssclasses:
 author: Hans Dönitz
 date: 2026-03-13
 blog: Aktuelles
+archived: true
 image:
   alt: DASEi KOMPASS-Förderung
   src: https://res.cloudinary.com/little-papillon/image/upload/c_fill,w_920,h_518,ar_16:9,g_auto/v1676759847/dasei/aus0_home1.jpg

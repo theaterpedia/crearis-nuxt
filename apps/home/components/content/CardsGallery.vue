@@ -105,6 +105,15 @@ const props = defineProps({
     type: Boolean,
     default: true,
   },
+  /**
+   * Blog preset: skip posts with `archived: true` (the homepage gallery sets it;
+   * the blog page's own galleries keep listing archived posts).
+   * Callout params arrive as strings, hence 'true'.
+   */
+  hide_archived: {
+    type: [Boolean, String],
+    default: false,
+  },
 })
 
 const card_suffix = props.preset === 'agenda' ? 'event' : 'post'
@@ -155,7 +164,7 @@ const where =
   props.preset === 'agenda'
     ? [{ _path: { $ne: '/agenda/_dir' } }]
     : props.preset === 'blog'
-      ? [{ _path: { $ne: '/blog/_dir' } }]
+      ? [{ _path: { $ne: '/blog/_dir' } }, ...((props.hide_archived === true || props.hide_archived === 'true') ? [{ archived: { $ne: true } }] : [])]
       : []
 const query: QueryBuilderParams = {
   path: getPath(folder),

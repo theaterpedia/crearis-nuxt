@@ -34,7 +34,7 @@ image:
 > [!cards-gallery| max_items=12 is=h2]
 > ## **Aktuelle Seminare & Termine**
 
-> [!cards-gallery|preset=blog sectionstyle=muted max_items=12 is=h2]
+> [!cards-gallery|preset=blog sectionstyle=muted max_items=12 is=h2 hide_archived=true]
 > ## **Forschung & Vernetzung**
 
 
