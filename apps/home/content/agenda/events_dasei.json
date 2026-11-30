@@ -1,13 +1,13 @@
 {
   "events": [
     {
-      "key": "a0_25",
+      "key": "a0_102",
       "shortcode": "a0",
-      "heading": "Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
-      "date_start": "2026-10-31 09:30:00",
-      "date_end": "2026-10-31 18:30:00",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-10-30 09:00:00",
+      "date_end": "2027-10-30 09:00:00",
       "hasOnlineSessions": true,
-      "homedomain": "dasei",
+      "homedomain": "dasei1",
       "instructor": "Cornelia Jung",
       "venue": "Institut Kineo",
       "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
@@ -16,13 +16,60 @@
       "venueStreet": "Schwanthalerstraße 91",
       "venueZip": "80336",
       "venueCity": "München",
-      "schedule": "FR 18:00-20:00 _online_\r\nSA 09:30-18:30",
+      "schedule": "FR 18:00-20:00 _online_\nSO 09:30-18:30",
       "agendaLines": [
         {
           "type": "Session",
           "provider": "Microsoft Teams",
           "weekday": "FRI",
-          "date": "2026-10-30",
+          "date": "2027-10-29",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-10-31",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_start_time auto-detected during import",
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
+      }
+    },
+    {
+      "key": "a0_119",
+      "shortcode": "a0",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-04-17 09:00:00",
+      "date_end": "2027-04-17 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Hans Dönitz",
+      "venue": "Tanzerei",
+      "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
+      "teachingUnits": 13,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 _online_\nSA 09:00-18:00",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-04-16",
           "startTime": "18:00",
           "endTime": "20:00",
           "locationHint": "Online"
@@ -30,23 +77,302 @@
         {
           "type": "Session",
           "weekday": "SAT",
-          "date": "2026-10-31",
+          "date": "2027-04-17",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a0_124",
+      "shortcode": "a0",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-09-12 09:00:00",
+      "date_end": "2027-09-12 09:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Cornelia Jung",
+      "venue": "Tanzerei",
+      "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
+      "teachingUnits": 13,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 _online_\nSA 09:00-18:00",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-09-10",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-09-11",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_start_time auto-detected during import",
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
+      }
+    },
+    {
+      "key": "a0_126",
+      "shortcode": "a0",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-04-18 09:30:00",
+      "date_end": "2027-04-18 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Kathrin Jung",
+      "venue": "Institut Kineo",
+      "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
+      "teachingUnits": 13,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 _online_\nSO 09:30-18:30",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-04-16",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-04-18",
           "startTime": "09:30",
           "endTime": "18:30"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "issues": {
-          "resolved": true,
-          "log": [
-            "2026-04-05 missing_start_time auto-detected during import",
-            "2026-04-05 missing_end_time auto-detected during import",
-            "2026-04-06 cleared_missing_end_time auto-resolved on re-import",
-            "2026-04-06 cleared_missing_start_time auto-resolved on re-import"
-          ]
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a0_132",
+      "shortcode": "a0",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-06-13 09:30:00",
+      "date_end": "2027-06-13 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Cornelia Jung",
+      "venue": "Institut Kineo",
+      "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
+      "teachingUnits": 13,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 _online_\nSO 09:30-18:30",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-06-11",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
         },
-        "updated": "2026-04-06"
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-06-13",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a0_140",
+      "shortcode": "a0",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-01-16 09:00:00",
+      "date_end": "2027-01-16 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Kathrin Jung",
+      "venue": "Tanzerei",
+      "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
+      "teachingUnits": 13,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 _online_\r\nSA 09:00-18:00",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-01-15",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-01-16",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a0_142",
+      "shortcode": "a0",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-06-12 09:00:00",
+      "date_end": "2027-06-12 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Cornelia Jung",
+      "venue": "Tanzerei",
+      "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
+      "teachingUnits": 13,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 _online_\nSA 09:00-18:00",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-06-11",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-06-12",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a0_146",
+      "shortcode": "a0",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-07-31 09:30:00",
+      "date_end": "2027-07-31 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Hans Dönitz",
+      "venue": "Institut Kineo",
+      "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
+      "teachingUnits": 13,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "DO 18:00-20:00 _online_\nSA 09:30-18:30",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "THU",
+          "date": "2027-07-29",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-07-31",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a0_147",
+      "shortcode": "a0",
+      "heading": "dasei1:A0 Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**",
+      "date_start": "2027-01-17 09:00:00",
+      "date_end": "2027-01-17 09:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Kathrin Jung",
+      "venue": "Tanzerei",
+      "teasertext": "Am Basistag erlebst Du die grundsätzlichen Zusammenhänge der Theaterpädagogik von DAS Ei konzentriert und ganz praktisch am eigenen Leib. Du erarbeitest Dir ausgehend von drei Zwischenreflexionen ein Grundverständnis der Module\r\n- Einstiege in’s Theaterspiel (Modul A)\r\n- Szenische Themenarbeit (Modul B)\r\n- Pädagogische Regie (Modul C)",
+      "teachingUnits": 13,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 _online_\r\nSA 09:00-18:00",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-01-15",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-01-16",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_start_time auto-detected during import",
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
       }
     },
     {
@@ -305,6 +631,98 @@
       }
     },
     {
+      "key": "a1_117",
+      "shortcode": "a1",
+      "heading": "dasei1:A1 Einführung in die Kreisanimation **Am Anfang war der Kreis**",
+      "date_start": "2027-10-09 09:00:00",
+      "date_end": "2027-10-09 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Hans Dönitz",
+      "venue": "Tanzerei",
+      "teasertext": "Den Einstieg in die elementare Animation bilden die Kreisspiele. Hier kommen Grundregeln und -phänomene von interaktivem Spiel sehr deutlich zum Vorschein. Zunächst beschäftigen wir uns mit den einfachen und offensichtlichen Impulsen entlang der Kreisbahn und quer durch die Kreismitte und lernen dann, zahlreiche Grundanforderungen des Theaterspiels im Kreisspiel zu trainieren.",
+      "teachingUnits": 17,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:00-18:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-10-08",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-10-09",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-10-12",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a1_145",
+      "shortcode": "a1",
+      "heading": "dasei1:A1 Einführung in die Kreisanimation **Am Anfang war der Kreis**",
+      "date_start": "2027-10-10 09:30:00",
+      "date_end": "2027-10-10 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Hans Dönitz",
+      "venue": "Institut Kineo",
+      "teasertext": "Den Einstieg in die elementare Animation bilden die Kreisspiele. Hier kommen Grundregeln und -phänomene von interaktivem Spiel sehr deutlich zum Vorschein. Zunächst beschäftigen wir uns mit den einfachen und offensichtlichen Impulsen entlang der Kreisbahn und quer durch die Kreismitte und lernen dann, zahlreiche Grundanforderungen des Theaterspiels im Kreisspiel zu trainieren.",
+      "teachingUnits": 17,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSO 09:30-18:30\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-10-08",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-10-10",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-10-12",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
       "key": "a1_21",
       "shortcode": "a1",
       "heading": "Einführung in die Kreisanimation **Am Anfang war der Kreis**",
@@ -404,10 +822,10 @@
     {
       "key": "a1_42",
       "shortcode": "a1",
-      "heading": "Einführung in die Kreisanimation **Am Anfang war der Kreis**",
+      "heading": "dasei: Einführung in die Kreisanimation **Am Anfang war der Kreis**",
       "date_start": "2027-05-06 19:00:00",
       "date_end": "2027-05-09 15:00:00",
-      "hasOnlineSessions": false,
+      "hasOnlineSessions": true,
       "homedomain": "dasei",
       "instructor": "Hans Dönitz",
       "venue": "Burgstallmühle",
@@ -417,8 +835,16 @@
       "venueStreet": "Burgstallmühle 1, Voggendorf (bei Bechhofen)",
       "venueZip": "91572",
       "venueCity": "Burgstallmühle / Voggendorf",
-      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDi. 18:00-21:00 ONLINE",
+      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDI 18:00-21:00 ONLINE",
       "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-05-04",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
         {
           "type": "Session",
           "weekday": "THU",
@@ -450,7 +876,7 @@
       ],
       "meta": {
         "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "updated": "2026-11-30"
       }
     },
     {
@@ -508,13 +934,13 @@
       }
     },
     {
-      "key": "a2_26",
+      "key": "a2_103",
       "shortcode": "a2",
-      "heading": "Arbeiten mit dem Zwei-Kreise-Modell **Die Bühne kommt von selbst**",
-      "date_start": "2026-10-24 09:00:00",
-      "date_end": "2026-10-27 21:00:00",
+      "heading": "dasei1:A2 Arbeiten mit dem Zwei-Kreise-Modell **Die Bühne kommt von selbst**",
+      "date_start": "2027-10-23 09:00:00",
+      "date_end": "2027-10-23 18:00:00",
       "hasOnlineSessions": true,
-      "homedomain": "dasei",
+      "homedomain": "dasei1",
       "instructor": "Hans Dönitz",
       "venue": "Tanzerei",
       "teasertext": "Wenn Du gelernt hast, die Interaktion der Gruppe im Kreis freizusetzen, entstehen fast von selbst 'Bühnenmomente'. Mit dem Zwei-Kreise-Modell lernst Du diese Momente gezielt zu gestalten und verbindest das Theaterpotential einfacher Animationen zu einem bühnenreifen Setting. Der Kreis öffnet sich zum Halbkreis und gibt in der Mitte eine Spielfläche frei.",
@@ -529,14 +955,14 @@
           "type": "Session",
           "provider": "Microsoft Teams",
           "weekday": "FRI",
-          "date": "2026-10-23",
+          "date": "2027-10-22",
           "startTime": "18:00",
           "endTime": "20:00"
         },
         {
           "type": "Session",
           "weekday": "SAT",
-          "date": "2026-10-24",
+          "date": "2027-10-23",
           "startTime": "09:00",
           "endTime": "18:00"
         },
@@ -544,23 +970,59 @@
           "type": "Session",
           "provider": "Microsoft Teams",
           "weekday": "TUE",
-          "date": "2026-10-27",
+          "date": "2027-10-26",
           "startTime": "18:00",
           "endTime": "21:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "issues": {
-          "resolved": true,
-          "log": [
-            "2026-04-05 missing_start_time auto-detected during import",
-            "2026-04-05 missing_end_time auto-detected during import",
-            "2026-04-06 fixed: date_start→first session (FRI online), date_end→last session (TUE online); locked"
-          ]
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a2_131",
+      "shortcode": "a2",
+      "heading": "dasei1:A2 Arbeiten mit dem Zwei-Kreise-Modell **Die Bühne kommt von selbst**",
+      "date_start": "2027-10-24 09:30:00",
+      "date_end": "2027-10-24 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Hans Dönitz",
+      "venue": "Institut Kineo",
+      "teasertext": "Wenn Du gelernt hast, die Interaktion der Gruppe im Kreis freizusetzen, entstehen fast von selbst 'Bühnenmomente'. Mit dem Zwei-Kreise-Modell lernst Du diese Momente gezielt zu gestalten und verbindest das Theaterpotential einfacher Animationen zu einem bühnenreifen Setting. Der Kreis öffnet sich zum Halbkreis und gibt in der Mitte eine Spielfläche frei.",
+      "teachingUnits": 17,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSO 09:30-18:30\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-10-22",
+          "startTime": "18:00",
+          "endTime": "20:00"
         },
-        "updated": "2026-05-28",
-        "locked": true
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-10-24",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-10-26",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
@@ -609,68 +1071,13 @@
       }
     },
     {
-      "key": "a3_22",
+      "key": "a3_120",
       "shortcode": "a3",
-      "heading": "Einführung in Raumlauf-Animation und Didaktik des Improvisationstrainings **Wege entstehen beim Gehen**",
-      "date_start": "2026-12-05 09:30:00",
-      "date_end": "2026-12-06 15:00:00",
+      "heading": "dasei1:A3 Einführung in Raumlauf-Animation und Didaktik des Improvisationstrainings **Wege entstehen beim Gehen**",
+      "date_start": "2027-12-04 09:15:00",
+      "date_end": "2027-12-05 15:00:00",
       "hasOnlineSessions": true,
-      "homedomain": "dasei",
-      "instructor": "Hans Dönitz",
-      "venue": "Tanzerei",
-      "teasertext": "Nichts kann das Ganz-Auf-Sicht-Gestellt-Sein der Bühnensituation besser vorwegnehmen, als ein einfacher 'Raumlauf' - Jene Übung, in der sich Teilnehmer mit einem konkreten 'Geh-Auftrag' kreuz und quer durch den Raum bewegen. Ein gründliches Verstehen des Geschehens ist nicht nur hilfreich, um den Raumlauf ordentlich anleiten zu können, sondern eröffnet immer neue Einblicke auf das Agieren im Bühnenraum.",
-      "teachingUnits": 22,
-      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
-      "venueStreet": "Kaiserstr. 177",
-      "venueZip": "90763",
-      "venueCity": "Nürnberg/Fürth",
-      "schedule": "FR 18:00-20:00 _online_\r\nSA 09:30-18:30\r\nSO 09:00-15:00\r\nDI 8.12 18:00-21:00 _online_",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2026-12-05",
-          "startTime": "09:30",
-          "endTime": "18:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2026-12-06",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "TUE",
-          "date": "2026-12-08",
-          "startTime": "18:00",
-          "endTime": "21:00",
-          "locationHint": "Online"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "FRI",
-          "startTime": "18:00",
-          "endTime": "20:00",
-          "locationHint": "Online"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "a3_31",
-      "shortcode": "a3",
-      "heading": "Einführung in Raumlauf-Animation und Didaktik des Improvisationstrainings **Wege entstehen beim Gehen**",
-      "date_start": "2026-11-28 09:15:00",
-      "date_end": "2026-11-29 15:00:00",
-      "hasOnlineSessions": true,
-      "homedomain": "dasei",
+      "homedomain": "dasei1",
       "instructor": "Hans Dönitz",
       "venue": "Institut Kineo",
       "teasertext": "Nichts kann das Ganz-Auf-Sicht-Gestellt-Sein der Bühnensituation besser vorwegnehmen, als ein einfacher 'Raumlauf' - Jene Übung, in der sich Teilnehmer mit einem konkreten 'Geh-Auftrag' kreuz und quer durch den Raum bewegen. Ein gründliches Verstehen des Geschehens ist nicht nur hilfreich, um den Raumlauf ordentlich anleiten zu können, sondern eröffnet immer neue Einblicke auf das Agieren im Bühnenraum.",
@@ -683,15 +1090,23 @@
       "agendaLines": [
         {
           "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-12-03",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
           "weekday": "SAT",
-          "date": "2026-11-28",
+          "date": "2027-12-04",
           "startTime": "09:15",
           "endTime": "18:15"
         },
         {
           "type": "Session",
           "weekday": "SUN",
-          "date": "2026-11-29",
+          "date": "2027-12-05",
           "startTime": "09:00",
           "endTime": "15:00"
         },
@@ -699,20 +1114,158 @@
           "type": "Session",
           "provider": "Microsoft Teams",
           "weekday": "TUE",
+          "date": "2027-12-07",
           "startTime": "18:00",
           "endTime": "21:00"
-        },
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a3_97",
+      "shortcode": "a3",
+      "heading": "dasei1:A3 Einführung in Raumlauf-Animation und Didaktik des Improvisationstrainings **Wege entstehen beim Gehen**",
+      "date_start": "2027-12-11 08:00:00",
+      "date_end": "2027-12-12 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Hans Dönitz",
+      "venue": "Tanzerei",
+      "teasertext": "Nichts kann das Ganz-Auf-Sicht-Gestellt-Sein der Bühnensituation besser vorwegnehmen, als ein einfacher 'Raumlauf' - Jene Übung, in der sich Teilnehmer mit einem konkreten 'Geh-Auftrag' kreuz und quer durch den Raum bewegen. Ein gründliches Verstehen des Geschehens ist nicht nur hilfreich, um den Raumlauf ordentlich anleiten zu können, sondern eröffnet immer neue Einblicke auf das Agieren im Bühnenraum.",
+      "teachingUnits": 22,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 _online_\nSA 09:30-18:30\nSO 09:00-15:00\nDI 10.12 online 1\n8:00-21:00",
+      "agendaLines": [
         {
           "type": "Session",
           "provider": "Microsoft Teams",
           "weekday": "FRI",
+          "date": "2027-12-10",
           "startTime": "18:00",
-          "endTime": "20:00"
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-12-11",
+          "startTime": "08:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-12-11",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-12-12",
+          "startTime": "09:00",
+          "endTime": "15:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a4_101",
+      "shortcode": "a4",
+      "heading": "dasei1:A4 Präsentation einer Geschichte **Szenische Lesung**",
+      "date_start": "2027-06-26 09:00:00",
+      "date_end": "2027-06-26 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Cornelia Jung",
+      "venue": "Tanzerei",
+      "teasertext": "Du erarbeitest dir spezifische Techniken, die es dir ermöglichen, unmittelbar in verschiedene Rollen zu schlüpfen. Für das teilnehmende Publikum bringst du auf diese Weise die Magie einer Geschichte zum Vorschein und interagierst als Animationsfigur. Die durch sie vermittelten Erlebnissen, können zum Auftakt eines Theaterstücks werden.",
+      "teachingUnits": 17,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:00-18:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-06-25",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-06-26",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-06-29",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a4_110",
+      "shortcode": "a4",
+      "heading": "dasei1:A4 Präsentation einer Geschichte **Szenische Lesung**",
+      "date_start": "2027-06-27 09:30:00",
+      "date_end": "2027-06-27 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Cornelia Jung",
+      "venue": "Institut Kineo",
+      "teasertext": "Du erarbeitest dir spezifische Techniken, die es dir ermöglichen, unmittelbar in verschiedene Rollen zu schlüpfen. Für das teilnehmende Publikum bringst du auf diese Weise die Magie einer Geschichte zum Vorschein und interagierst als Animationsfigur. Die durch sie vermittelten Erlebnissen, können zum Auftakt eines Theaterstücks werden.",
+      "teachingUnits": 17,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSO 09:30-18:30\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-06-25",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-06-27",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-06-29",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
@@ -871,10 +1424,10 @@
     {
       "key": "a4_41",
       "shortcode": "a4",
-      "heading": "Präsentation einer Geschichte **Szenische Lesung**",
+      "heading": "dasei: Präsentation einer Geschichte **Szenische Lesung**",
       "date_start": "2027-09-23 19:00:00",
       "date_end": "2027-09-26 15:00:00",
-      "hasOnlineSessions": false,
+      "hasOnlineSessions": true,
       "homedomain": "dasei",
       "instructor": "Kathrin Jung",
       "venue": "Burgstallmühle",
@@ -884,8 +1437,16 @@
       "venueStreet": "Burgstallmühle 1, Voggendorf (bei Bechhofen)",
       "venueZip": "91572",
       "venueCity": "Burgstallmühle / Voggendorf",
-      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDi. 18:00-21:00 ONLINE",
+      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDI 18:00-21:00 ONLINE",
       "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-09-21",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
         {
           "type": "Session",
           "weekday": "THU",
@@ -917,7 +1478,99 @@
       ],
       "meta": {
         "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "updated": "2026-11-30"
+      }
+    },
+    {
+      "key": "a5_115",
+      "shortcode": "a5",
+      "heading": "dasei1:A5 Stückentwicklung basierend auf Mitspieltheater **Figurenkarussell**",
+      "date_start": "2027-07-18 09:30:00",
+      "date_end": "2027-07-18 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Cornelia Jung",
+      "venue": "Institut Kineo",
+      "teasertext": "Mithilfe des Figurenkarussells animierst du das teilnehmende Publikum aktiv in das Bühnengeschehen einzusteigen. Mühelos und ohne Umschweife gelingt es so, Zuschauende zu Mitspielenden zu machen. Wurde eine Rolle von einem oder mehreren Teilnehmenden übernommen, dreht sich das Figurenkarussell zur nächsten Figur.",
+      "teachingUnits": 17,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSO 09:30-18:30\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-07-16",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-07-18",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-07-20",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "a5_139",
+      "shortcode": "a5",
+      "heading": "dasei1:A5 Stückentwicklung basierend auf Mitspieltheater **Figurenkarussell**",
+      "date_start": "2027-07-17 09:00:00",
+      "date_end": "2027-07-17 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei1",
+      "instructor": "Cornelia Jung",
+      "venue": "Tanzerei",
+      "teasertext": "Mithilfe des Figurenkarussells animierst du das teilnehmende Publikum aktiv in das Bühnengeschehen einzusteigen. Mühelos und ohne Umschweife gelingt es so, Zuschauende zu Mitspielenden zu machen. Wurde eine Rolle von einem oder mehreren Teilnehmenden übernommen, dreht sich das Figurenkarussell zur nächsten Figur.",
+      "teachingUnits": 17,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:00-18:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-07-16",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-07-17",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2027-07-20",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
@@ -1330,14 +1983,14 @@
     {
       "key": "aa_65",
       "shortcode": "aa",
-      "heading": "Kurseinstieg **Online-Teaser \"Einstiege ins Theaterspiel\"**",
+      "heading": "dasei: Kurseinstieg **Online-Teaser \"Einstiege ins Theaterspiel\"**",
       "date_start": "2027-01-07 18:00:00",
       "date_end": "2027-01-07 20:00:00",
       "hasOnlineSessions": true,
       "homedomain": "dasei",
       "instructor": "Hans Dönitz",
       "venue": "",
-      "teasertext": "Du erwägst schon länger in die Theaterpädagogik einzusteigen? Du suchst nach qualifizierter Ausbildung in diesem Bereich? Vielleicht bist du bereits fest entschlossen, bei DAS Ei zu starten? \r\nDann melde dich an, zum unverbindlichen Online-Teaser!\r\nHier erfährst du alles über unsere Philosophie, kannst deine Fragen direkt im Gespräch klären und erhältst wichtige Infos zum nächsten Kursstart.",
+      "teasertext": "Du erwägst schon länger in die Theaterpädagogik einzusteigen? Du suchst nach qualifizierter Ausbildung in diesem Bereich? Vielleicht bist du bereits fest entschlossen, bei DAS Ei zu starten? \nDann melde dich an, zum unverbindlichen Online-Teaser!\nHier erfährst du alles über unsere Philosophie, kannst deine Fragen direkt im Gespräch klären und erhältst wichtige Infos zum nächsten Kursstart.",
       "teachingUnits": 0,
       "venueFormatted": "",
       "venueStreet": "",
@@ -1357,17 +2010,57 @@
       ],
       "meta": {
         "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "updated": "2026-11-30"
       }
     },
     {
-      "key": "az_39",
-      "shortcode": "az",
-      "heading": "1. Orientierungsgespräch mit Institutsleitung DAS Ei **Orientierungsgespräch/Beratung**",
-      "date_start": "2026-10-15 09:00:00",
-      "date_end": "2026-11-10 09:00:00",
-      "hasOnlineSessions": false,
+      "key": "aa_96",
+      "shortcode": "aa",
+      "heading": "dasei: Kurseinstieg **Online-Teaser \"Einstiege ins Theaterspiel\"**",
+      "date_start": "2026-12-11 09:00:00",
+      "date_end": "2026-12-11 09:00:00",
+      "hasOnlineSessions": true,
       "homedomain": "dasei",
+      "instructor": "Hans Dönitz",
+      "venue": "Theaterpedia",
+      "teasertext": "Du erwägst schon länger in die Theaterpädagogik einzusteigen? Du suchst nach qualifizierter Ausbildung in diesem Bereich? Vielleicht bist du bereits fest entschlossen, bei DAS Ei zu starten? \nDann melde dich an, zum unverbindlichen Online-Teaser!\nHier erfährst du alles über unsere Philosophie, kannst deine Fragen direkt im Gespräch klären und erhältst wichtige Infos zum nächsten Kursstart.",
+      "teachingUnits": 0,
+      "venueFormatted": "Vacherstr. 144, 90766 Fürth",
+      "venueStreet": "Vacherstr. 144",
+      "venueZip": "90766",
+      "venueCity": "Fürth",
+      "schedule": "DO 18:00-20:00 _online_",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "THU",
+          "date": "2026-12-10",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_start_time auto-detected during import",
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
+      }
+    },
+    {
+      "key": "az_144",
+      "shortcode": "az",
+      "heading": "dasei1:AZ 1. Orientierungsgespräch mit Institutsleitung DAS Ei **Orientierungsgespräch/Beratung**",
+      "date_start": "2027-10-15 09:00:00",
+      "date_end": "2027-11-10 09:00:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei1",
       "instructor": "Hans Dönitz",
       "venue": "",
       "teasertext": "1. Orientierungsgespräch/Beratung\r\npersönlicher Seminarplan Grundlagenbildung (Optionen / Fortbildung 5 Wochenenden / Vollanmeldung)",
@@ -1380,33 +2073,123 @@
       "agendaLines": [
         {
           "type": "Session",
-          "weekday": "THU",
-          "date": "2026-10-15",
+          "weekday": "FRI",
+          "date": "2027-10-15",
           "startTime": "09:00",
           "endTime": "09:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
+        "created": "2026-11-30",
         "issues": {
-          "resolved": true,
+          "resolved": false,
           "log": [
-            "2026-04-05 missing_end_time auto-detected during import",
-            "2026-04-06 locked as-is: end date is booking window, not a session"
-          ]
-        },
-        "updated": "2026-04-06",
-        "locked": true
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
       }
     },
     {
-      "key": "b2_27",
+      "key": "b1_118",
+      "shortcode": "b1",
+      "heading": "dasei2:B1 Einführung in die Arbeit mit Standbildern **Das fiktive Situationsbildverfahren**",
+      "date_start": "2028-01-16 09:30:00",
+      "date_end": "2028-01-16 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Institut Kineo",
+      "teasertext": "Die Standardmethode der Szenischen Themenarbeit mit Bildern hat einen festen Ablauf von 20-30 Min. Dauer. Sie wird zu einem Thema mehrfach hintereinander durchgeführt und führt die Gruppe in einen tiefen Themenprozess.",
+      "teachingUnits": 17,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSO 09:30-18:30\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-01-14",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-01-16",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-01-18",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b1_98",
+      "shortcode": "b1",
+      "heading": "dasei2:B1 Einführung in die Arbeit mit Standbildern **Das fiktive Situationsbildverfahren**",
+      "date_start": "2028-01-15 09:00:00",
+      "date_end": "2028-01-15 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Tanzerei",
+      "teasertext": "Die Standardmethode der Szenischen Themenarbeit mit Bildern hat einen festen Ablauf von 20-30 Min. Dauer. Sie wird zu einem Thema mehrfach hintereinander durchgeführt und führt die Gruppe in einen tiefen Themenprozess.",
+      "teachingUnits": 17,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:00-18:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-01-14",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-01-15",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-01-18",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b2_104",
       "shortcode": "b2",
-      "heading": "Szenische Themenarbeit mit kreativen Bildern **Klischees, Situationen & Skulpturen**",
-      "date_start": "2027-02-25 19:00:00",
-      "date_end": "2027-02-28 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
+      "heading": "dasei2:B2 Szenische Themenarbeit mit kreativen Bildern **Klischees, Situationen & Skulpturen**",
+      "date_start": "2028-03-09 19:00:00",
+      "date_end": "2028-03-12 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
       "instructor": "Hans Dönitz",
       "venue": "Burgstallmühle",
       "teasertext": "Wir lernen, Einstiege und Ausstiege mit spielerischen Standbildern zu gestalten, innere Haltungen, Veränderungen und Ergebnisse sichtbar zu machen.",
@@ -1415,40 +2198,392 @@
       "venueStreet": "Burgstallmühle 1, Voggendorf (bei Bechhofen)",
       "venueZip": "91572",
       "venueCity": "Burgstallmühle / Voggendorf",
-      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDi. 18:00-21:00 ONLINE",
+      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDI 18:00-21:00 ONLINE",
       "agendaLines": [
         {
           "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-03-07",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
           "weekday": "THU",
-          "date": "2027-02-25",
+          "date": "2028-03-09",
           "startTime": "19:00",
           "endTime": "21:00"
         },
         {
           "type": "Session",
           "weekday": "FRI",
-          "date": "2027-02-26",
+          "date": "2028-03-10",
           "startTime": "09:00",
           "endTime": "18:00"
         },
         {
           "type": "Session",
           "weekday": "SAT",
-          "date": "2027-02-27",
+          "date": "2028-03-11",
           "startTime": "09:00",
           "endTime": "18:00"
         },
         {
           "type": "Session",
           "weekday": "SUN",
-          "date": "2027-02-28",
+          "date": "2028-03-12",
           "startTime": "09:00",
           "endTime": "15:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b2_121",
+      "shortcode": "b2",
+      "heading": "dasei2:B2 Szenische Themenarbeit mit kreativen Bildern **Klischees, Situationen & Skulpturen**",
+      "date_start": "2028-02-06 09:30:00",
+      "date_end": "2028-02-06 18:30:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Institut Kineo",
+      "teasertext": "Wir lernen, Einstiege und Ausstiege mit spielerischen Standbildern zu gestalten, innere Haltungen, Veränderungen und Ergebnisse sichtbar zu machen.",
+      "teachingUnits": 24,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSO 09:30-18:30\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-02-04",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-02-06",
+          "startTime": "09:30",
+          "endTime": "18:30"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-02-08",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b2_136",
+      "shortcode": "b2",
+      "heading": "dasei2:B2 Szenische Themenarbeit mit kreativen Bildern **Klischees, Situationen & Skulpturen**",
+      "date_start": "2028-02-05 09:00:00",
+      "date_end": "2028-02-05 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Tanzerei",
+      "teasertext": "Wir lernen, Einstiege und Ausstiege mit spielerischen Standbildern zu gestalten, innere Haltungen, Veränderungen und Ergebnisse sichtbar zu machen.",
+      "teachingUnits": 24,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:00-18:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-02-04",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-02-05",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-02-08",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b3_133",
+      "shortcode": "b3",
+      "heading": "dasei2:B3 Biografische Ansätze & Gruppendynamik **Standbilder mit echten Erlebnissen**",
+      "date_start": "2028-02-19 09:15:00",
+      "date_end": "2028-02-20 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Institut Kineo",
+      "teasertext": "Wir lernen, wie zu typischen biografischen Themen mit gutem Rollenschutz tatsächliche Erlebnisse als Standbilder gebaut und untersucht werden können.",
+      "teachingUnits": 24,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-02-18",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-02-19",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-02-20",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-02-22",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b4_109",
+      "shortcode": "b4",
+      "heading": "dasei2:B4 Spielraum Rolle - Mit und Gegenspieler:innen **Themenzentriertes Rollenspiel**",
+      "date_start": "2028-03-24 19:00:00",
+      "date_end": "2028-03-26 15:00:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei2",
+      "instructor": "Christine Oppel",
+      "venue": "Tanzerei",
+      "teasertext": "Über die Methode des Soziodramas verhandelt die ganze Gruppe gesellschaftspolitische Themen, der Raum wird zur Bühne ohne Publikum. Dadurch sind ästhetische Aspekte unwichtig und du kannst dich ganz auf das Erleben und deine inneren Prozesse einlassen. Als Technik übst du das Rolleninterview, das den Spieler:innen eine Rollenübernahme ermöglicht.",
+      "teachingUnits": 24,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 19:00-21:30\r\nSA 09:00-18:00\r\nSO 09:00-15:00",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-03-24",
+          "startTime": "19:00",
+          "endTime": "21:30"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-03-25",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-03-26",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b4_137",
+      "shortcode": "b4",
+      "heading": "dasei2:B4 Spielraum Rolle - Mit und Gegenspieler:innen **Themenzentriertes Rollenspiel**",
+      "date_start": "2028-03-31 19:00:00",
+      "date_end": "2028-04-02 15:00:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei2",
+      "instructor": "Christine Oppel",
+      "venue": "Mue: Stachus",
+      "teasertext": "Über die Methode des Soziodramas verhandelt die ganze Gruppe gesellschaftspolitische Themen, der Raum wird zur Bühne ohne Publikum. Dadurch sind ästhetische Aspekte unwichtig und du kannst dich ganz auf das Erleben und deine inneren Prozesse einlassen. Als Technik übst du das Rolleninterview, das den Spieler:innen eine Rollenübernahme ermöglicht.",
+      "teachingUnits": 24,
+      "venueFormatted": "München",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "München",
+      "schedule": "FR 19:00-21:30\r\nSA 09:00-18:00\r\nSO 09:00-15:00",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-03-31",
+          "startTime": "19:00",
+          "endTime": "21:30"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-04-01",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-04-02",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b5_105",
+      "shortcode": "b5",
+      "heading": "dasei2:B5 Selbsterfahrung in der Fremdrolle **Problemzentriertes Rollenspiel**",
+      "date_start": "2028-05-12 18:00:00",
+      "date_end": "2028-05-14 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Christine Oppel",
+      "venue": "Mue: Stachus",
+      "teasertext": "An diesem WE wird der Fokus kleiner, persönlicher. Anhand fiktiver, sozialer Konflikte werden Situationskarten entwickelt und Rollenspiele angelegt. In der Auswertung fließen dann sämtliche Betrachtungen, nämlich aus der Rolle der Spieler:innen und der Beobachter:innen ein.  Im übenden Rollenspiel kannst du Verhaltensänderungen und Ziele ausprobieren und Lösungsmöglichkeiten mit der Gruppe erarbeiten.",
+      "teachingUnits": 37,
+      "venueFormatted": "München",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-05-09",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-05-12",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-05-13",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-05-14",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "b5_129",
+      "shortcode": "b5",
+      "heading": "dasei2:B5 Selbsterfahrung in der Fremdrolle **Problemzentriertes Rollenspiel**",
+      "date_start": "2028-04-27 19:00:00",
+      "date_end": "2028-04-30 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Christine Oppel",
+      "venue": "Burgstallmühle",
+      "teasertext": "An diesem WE wird der Fokus kleiner, persönlicher. Anhand fiktiver, sozialer Konflikte werden Situationskarten entwickelt und Rollenspiele angelegt. In der Auswertung fließen dann sämtliche Betrachtungen, nämlich aus der Rolle der Spieler:innen und der Beobachter:innen ein.  Im übenden Rollenspiel kannst du Verhaltensänderungen und Ziele ausprobieren und Lösungsmöglichkeiten mit der Gruppe erarbeiten.",
+      "teachingUnits": 37,
+      "venueFormatted": "Burgstallmühle 1, Voggendorf (bei Bechhofen), 91572 Burgstallmühle / Voggendorf",
+      "venueStreet": "Burgstallmühle 1, Voggendorf (bei Bechhofen)",
+      "venueZip": "91572",
+      "venueCity": "Burgstallmühle / Voggendorf",
+      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDI 18:00-21:00 ONLINE",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-04-25",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "THU",
+          "date": "2028-04-27",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-04-28",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-04-29",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-04-30",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
@@ -1504,61 +2639,9 @@
       }
     },
     {
-      "key": "b5_35",
-      "shortcode": "b5",
-      "heading": "Selbsterfahrung in der Fremdrolle **Problemzentriertes Rollenspiel**",
-      "date_start": "2027-04-22 19:00:00",
-      "date_end": "2027-04-25 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Christine Oppel",
-      "venue": "Burgstallmühle",
-      "teasertext": "An diesem WE wird der Fokus kleiner, persönlicher. Anhand fiktiver, sozialer Konflikte werden Situationskarten entwickelt und Rollenspiele angelegt. In der Auswertung fließen dann sämtliche Betrachtungen, nämlich aus der Rolle der Spieler:innen und der Beobachter:innen ein.  Im übenden Rollenspiel kannst du Verhaltensänderungen und Ziele ausprobieren und Lösungsmöglichkeiten mit der Gruppe erarbeiten.",
-      "teachingUnits": 37,
-      "venueFormatted": "Burgstallmühle 1, Voggendorf (bei Bechhofen), 91572 Burgstallmühle / Voggendorf",
-      "venueStreet": "Burgstallmühle 1, Voggendorf (bei Bechhofen)",
-      "venueZip": "91572",
-      "venueCity": "Burgstallmühle / Voggendorf",
-      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDi. 18:00-21:00 ONLINE",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "THU",
-          "date": "2027-04-22",
-          "startTime": "19:00",
-          "endTime": "21:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2027-04-23",
-          "startTime": "09:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2027-04-24",
-          "startTime": "09:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2027-04-25",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
       "key": "b7_70",
       "shortcode": "b7",
-      "heading": "Eine Bühne voll Erfahrung **Forumtheater**",
+      "heading": "dasei: Eine Bühne voll Erfahrung **Forumtheater**",
       "date_start": "2027-01-23 09:15:00",
       "date_end": "2027-01-24 15:00:00",
       "hasOnlineSessions": true,
@@ -1573,6 +2656,14 @@
       "venueCity": "Nürnberg/Fürth",
       "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
       "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2027-01-22",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
         {
           "type": "Session",
           "weekday": "SAT",
@@ -1591,26 +2682,20 @@
           "type": "Session",
           "provider": "Microsoft Teams",
           "weekday": "TUE",
+          "date": "2027-01-26",
           "startTime": "18:00",
           "endTime": "21:00"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "FRI",
-          "startTime": "18:00",
-          "endTime": "20:00"
         }
       ],
       "meta": {
         "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "updated": "2026-11-30"
       }
     },
     {
       "key": "b7_94",
       "shortcode": "b7",
-      "heading": "Eine Bühne voll Erfahrung **Forumtheater**",
+      "heading": "dasei: Eine Bühne voll Erfahrung **Forumtheater**",
       "date_start": "2028-01-22 09:15:00",
       "date_end": "2028-01-23 15:00:00",
       "hasOnlineSessions": true,
@@ -1642,73 +2727,133 @@
         {
           "type": "Session",
           "provider": "Microsoft Teams",
-          "weekday": "TUE",
+          "weekday": "FRI",
           "startTime": "18:00",
-          "endTime": "21:00"
+          "endTime": "20:00"
         },
         {
           "type": "Session",
           "provider": "Microsoft Teams",
-          "weekday": "FRI",
+          "weekday": "TUE",
           "startTime": "18:00",
-          "endTime": "20:00"
+          "endTime": "21:00"
         }
       ],
       "meta": {
         "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "updated": "2026-11-30"
       }
     },
     {
-      "key": "b8_71",
-      "shortcode": "b8",
-      "heading": "Bilder werden lebendig **Bewegte Themenarbeit**",
-      "date_start": "2027-01-23 09:15:00",
-      "date_end": "2027-01-24 15:00:00",
-      "hasOnlineSessions": true,
-      "homedomain": "dasei",
-      "instructor": "Rosalin Hertrich",
-      "venue": "Institut Kineo",
-      "teasertext": "",
-      "teachingUnits": 24,
-      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
-      "venueStreet": "Schwanthalerstraße 91",
-      "venueZip": "80336",
-      "venueCity": "München",
-      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "key": "bx_107",
+      "shortcode": "bx",
+      "heading": "dasei2:BX Begleitetes Praxisprojekt in der Grundschule **Basisprojekt „Freundschaft“**",
+      "date_start": "2028-06-29 07:45:00",
+      "date_end": "2028-06-30 16:30:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "",
+      "teasertext": "Der Kurs schließt das Basisjahr mit einem gemeinsam durchgeführten Projekt in der Grundschule ab. Du arbeitest Solo oder im Duo nach einer der Methoden aus Modul A oder Modul B mit einer Gruppe von ca. 10 Kindern zu einem für sie zentralen Thema. Wir begleiten diesen Prozess in Vorbereitung und Durchführung.",
+      "teachingUnits": 37,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "GROßRAUM NÜRNBERG\nDO 7:45-17:00\nFR 7:45-16:30",
       "agendaLines": [
         {
           "type": "Session",
-          "weekday": "SAT",
-          "date": "2027-01-23",
-          "startTime": "09:15",
-          "endTime": "18:15"
+          "weekday": "THU",
+          "date": "2028-06-29",
+          "startTime": "07:45",
+          "endTime": "17:00"
         },
         {
           "type": "Session",
-          "weekday": "SUN",
-          "date": "2027-01-24",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        },
+          "weekday": "FRI",
+          "date": "2028-06-30",
+          "startTime": "07:45",
+          "endTime": "16:30"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "bx_108",
+      "shortcode": "bx",
+      "heading": "dasei2:BX Begleitetes Praxisprojekt in der Grundschule **Basisprojekt „Freundschaft“**",
+      "date_start": "2028-02-01 19:30:00",
+      "date_end": "2028-05-18 09:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "",
+      "teasertext": "Der Kurs schließt das Basisjahr mit einem gemeinsam durchgeführten Projekt in der Grundschule ab. Du arbeitest Solo oder im Duo nach einer der Methoden aus Modul A oder Modul B mit einer Gruppe von ca. 10 Kindern zu einem für sie zentralen Thema. Wir begleiten diesen Prozess in Vorbereitung und Durchführung.",
+      "teachingUnits": 37,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "5 online-Termine DI 19:30-21:00",
+      "agendaLines": [
         {
           "type": "Session",
           "provider": "Microsoft Teams",
           "weekday": "TUE",
-          "startTime": "18:00",
+          "date": "2028-02-01",
+          "startTime": "19:30",
           "endTime": "21:00"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "FRI",
-          "startTime": "18:00",
-          "endTime": "20:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
+      }
+    },
+    {
+      "key": "bx_122",
+      "shortcode": "bx",
+      "heading": "dasei2:BX Begleitetes Praxisprojekt in der Grundschule **Basisprojekt „Freundschaft“**",
+      "date_start": "2028-06-26 07:45:00",
+      "date_end": "2028-06-27 16:30:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "",
+      "teasertext": "Der Kurs schließt das Basisjahr mit einem gemeinsam durchgeführten Projekt in der Grundschule ab. Du arbeitest Solo oder im Duo nach einer der Methoden aus Modul A oder Modul B mit einer Gruppe von ca. 10 Kindern zu einem für sie zentralen Thema. Wir begleiten diesen Prozess in Vorbereitung und Durchführung.",
+      "teachingUnits": 37,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "GROßRAUM MÜNCHEN\nMO 7:45-17:00\nDI 7:45-16:30",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "weekday": "MON",
+          "date": "2028-06-26",
+          "startTime": "07:45",
+          "endTime": "17:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "TUE",
+          "date": "2028-06-27",
+          "startTime": "07:45",
+          "endTime": "16:30"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
@@ -1822,6 +2967,36 @@
           ]
         },
         "updated": "2026-04-06"
+      }
+    },
+    {
+      "key": "c0_125",
+      "shortcode": "c0",
+      "heading": "dasei2:C0 Das Fundament entsteht **Theoretische Einführung**",
+      "date_start": "2028-05-20 09:00:00",
+      "date_end": "2028-05-20 12:00:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei2",
+      "instructor": "Esther Sambale",
+      "venue": "",
+      "teasertext": "Du lernst zwei verschiedene konzeptionelle Ansätze kennen:   \r\nIm episch-dramatischen Modell erfährst du, wie du eine Geschichte spannend erzählen kannst (C1-C4). Im performativ-postdramatischen Modell erarbeitet ihr eine szenische Collage und beleuchtet ein Thema aus verschiedenen Perspektiven (C5-C8). JedeR Teilnehmende wird sowohl in die Leitungsverantwortung (Regie) gehen als auch als Spieler:in die Bühne betreten.",
+      "teachingUnits": 8,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "THEORIE-SEMINAR:\n09:00-12:00 / 14:00-16:00 Uhr",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-05-20",
+          "startTime": "09:00",
+          "endTime": "12:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
@@ -1961,6 +3136,112 @@
       }
     },
     {
+      "key": "c1_111",
+      "shortcode": "c1",
+      "heading": "dasei2:C1 Welche Themen verbindet die Gruppe **Initiierung**",
+      "date_start": "2028-05-26 15:00:00",
+      "date_end": "2028-05-28 16:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Rosalin Hertrich",
+      "venue": "Eine Welt Haus",
+      "teasertext": "Ein gemeinsames Erlebnis schweißt die Gruppe für die bevorstehende Theaterproduktion zusammen. Ein kreativer Konsensprozess ermöglicht die kritische Auseinandersetzung mit dem Thema. Hier beginnt die Identifikation mit dem entstehenden Stück und dem Ensemble.",
+      "teachingUnits": 32,
+      "venueFormatted": "Schwanthalerstr. 80, 80336 München",
+      "venueStreet": "Schwanthalerstr. 80",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 15:00-21:00*\nSA 09:00-18:00\nSO 09:00-16:00\nDI 18:00-20:00 _online_",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-05-23",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-05-26",
+          "startTime": "15:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-05-27",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-05-28",
+          "startTime": "09:00",
+          "endTime": "16:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "c1_99",
+      "shortcode": "c1",
+      "heading": "dasei2:C1 Welche Themen verbindet die Gruppe **Initiierung**",
+      "date_start": "2028-05-26 15:00:00",
+      "date_end": "2028-05-28 16:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Esther Sambale",
+      "venue": "",
+      "teasertext": "Ein gemeinsames Erlebnis schweißt die Gruppe für die bevorstehende Theaterproduktion zusammen. Ein kreativer Konsensprozess ermöglicht die kritische Auseinandersetzung mit dem Thema. Hier beginnt die Identifikation mit dem entstehenden Stück und dem Ensemble.",
+      "teachingUnits": 32,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "FR 15:00-21:00*\nSA 09:00-18:00\nSO 09:00-16:00\nDI 18:00-20:00 _online_",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-05-23",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "locationHint": "Online"
+        },
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-05-26",
+          "startTime": "15:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-05-27",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-05-28",
+          "startTime": "09:00",
+          "endTime": "16:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
       "key": "c3_11",
       "shortcode": "c3",
       "heading": "Die Geschichte wird lebendig **Inszenierung über die Stimme**",
@@ -2020,6 +3301,244 @@
       }
     },
     {
+      "key": "c3_127",
+      "shortcode": "c3",
+      "heading": "dasei2:C3 Die Geschichte wird lebendig **Inszenierung über die Stimme**",
+      "date_start": "2028-07-12 16:00:00",
+      "date_end": "2028-07-16 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Esther Sambale",
+      "venue": "",
+      "teasertext": "In einer kreativen Phase experimentieren die Teilnehmenden mit Stimme, Klang und Bedeutung. Sie stellen biographische Bezüge her und können nun ihre Rolle sprachlich gestalten.",
+      "teachingUnits": 52,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "MI 16:00-21:00 _KOFFERFABRIK_\nDO 15:00-21:00*\nFR 14:00-20:00*\nSA 09:00-18:00\nSO 09:00-18:00\nDI nach Aufführg. 18:00-20:00 online: Reflexion",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "weekday": "WED",
+          "date": "2028-07-12",
+          "startTime": "16:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "WED",
+          "date": "2028-07-12",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "THU",
+          "date": "2028-07-13",
+          "startTime": "15:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-07-14",
+          "startTime": "14:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-07-15",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-07-16",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "c3_138",
+      "shortcode": "c3",
+      "heading": "dasei2:C3 Die Geschichte wird lebendig **Inszenierung über die Stimme**",
+      "date_start": "2028-07-19 16:00:00",
+      "date_end": "2028-07-23 18:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Rosalin Hertrich",
+      "venue": "Eine Welt Haus",
+      "teasertext": "In einer kreativen Phase experimentieren die Teilnehmenden mit Stimme, Klang und Bedeutung. Sie stellen biographische Bezüge her und können nun ihre Rolle sprachlich gestalten.",
+      "teachingUnits": 52,
+      "venueFormatted": "Schwanthalerstr. 80, 80336 München",
+      "venueStreet": "Schwanthalerstr. 80",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "MI 16:00-21:00\nDO 15:00-21:00*\nFR 14:00-20:00*\nSA 09:00-18:00\nSO 09:00-18:00\nDI nach Aufführg. 18:00-20:00 online: Reflexion",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "weekday": "WED",
+          "date": "2028-07-19",
+          "startTime": "16:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "WED",
+          "date": "2028-07-19",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "THU",
+          "date": "2028-07-20",
+          "startTime": "15:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-07-21",
+          "startTime": "14:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-07-22",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-07-23",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "c5_116",
+      "shortcode": "c5",
+      "heading": "dasei2:C5 szenisches Material zu 2-3 Themen generieren **Kreativer Prozess in der Stückentwicklung**",
+      "date_start": "2028-09-22 18:00:00",
+      "date_end": "2028-09-24 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Eleanora Allerdings",
+      "venue": "Institut Kineo",
+      "teasertext": "Angelehnt an den RSVP Zyklus von Anna und Leonhard Halprin lernt die Gruppe ein Verfahren zur kreativen Produktion szenischen Materials kennen. Das Format „szenische Collage“  wird in seinen Grundelementen vorgestellt.",
+      "teachingUnits": 24,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-09-19",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-09-22",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-09-23",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-09-24",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "c5_134",
+      "shortcode": "c5",
+      "heading": "dasei2:C5 szenisches Material zu 2-3 Themen generieren **Kreativer Prozess in der Stückentwicklung**",
+      "date_start": "2028-10-13 18:00:00",
+      "date_end": "2028-10-15 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Eleanora Allerdings",
+      "venue": "Nbg: KHG",
+      "teasertext": "Angelehnt an den RSVP Zyklus von Anna und Leonhard Halprin lernt die Gruppe ein Verfahren zur kreativen Produktion szenischen Materials kennen. Das Format „szenische Collage“  wird in seinen Grundelementen vorgestellt.",
+      "teachingUnits": 24,
+      "venueFormatted": "Königstraße 64, 90429 Nürnberg",
+      "venueStreet": "Königstraße 64",
+      "venueZip": "90429",
+      "venueCity": "Nürnberg",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-10-10",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-10-13",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-10-14",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-10-15",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
       "key": "c5_15",
       "shortcode": "c5",
       "heading": "szenisches Material zu 2-3 Themen generieren **Kreativer Prozess in der Stückentwicklung**",
@@ -2062,6 +3581,59 @@
       "meta": {
         "created": "2026-04-05",
         "updated": "2026-04-06"
+      }
+    },
+    {
+      "key": "c6_113",
+      "shortcode": "c6",
+      "heading": "dasei2:C6 Erforschung und Entscheidung des Themas der Collage **Szenisches Material generieren im Zyklusmodell - 1**",
+      "date_start": "2028-10-20 18:00:00",
+      "date_end": "2028-10-22 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Eleanora Allerdings",
+      "venue": "Institut Kineo",
+      "teasertext": "Ausgehend vom Zyklusmodell (s.C5) erarbeitest du szenisches Material mit den Schwerpunkten Bewegung - Körper und Raum, unter anderem legen wir eine Choreografie an. Du erlebst dich als Spieler:in, die aktiv ihre Ideen zu inhaltlichen und gestalterischen Aspekten einbringen kann.",
+      "teachingUnits": 24,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-10-17",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-10-20",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-10-21",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-10-22",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
@@ -2110,9 +3682,180 @@
       }
     },
     {
+      "key": "c6_141",
+      "shortcode": "c6",
+      "heading": "dasei2:C6 Erforschung und Entscheidung des Themas der Collage **Szenisches Material generieren im Zyklusmodell - 1**",
+      "date_start": "2028-11-10 18:00:00",
+      "date_end": "2028-11-12 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Eleanora Allerdings",
+      "venue": "Nbg: KHG",
+      "teasertext": "Ausgehend vom Zyklusmodell (s.C5) erarbeitest du szenisches Material mit den Schwerpunkten Bewegung - Körper und Raum, unter anderem legen wir eine Choreografie an. Du erlebst dich als Spieler:in, die aktiv ihre Ideen zu inhaltlichen und gestalterischen Aspekten einbringen kann.",
+      "teachingUnits": 24,
+      "venueFormatted": "Königstraße 64, 90429 Nürnberg",
+      "venueStreet": "Königstraße 64",
+      "venueZip": "90429",
+      "venueCity": "Nürnberg",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-11-07",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2028-11-10",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-11-11",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-11-12",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "c7_106",
+      "shortcode": "c7",
+      "heading": "dasei2:C7 Schwerpunkte Text, Stimme, Audio **Szenisches Material generieren im Zyklusmodell - 2**",
+      "date_start": "2028-12-08 09:00:00",
+      "date_end": "2028-12-10 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Eleanora Allerdings",
+      "venue": "Nbg: KHG",
+      "teasertext": "Wir arbeiten mit der Generierung von Text sowie experimentellen Umgangsweisen mit Text und Stimme (z.B. chorische Elemente) und dem Einsatz verschiedener akustischer Mittel. Zunehmend fokussieren wir auf dramaturgische Gesichtspunkte der entstehenden Inszenierung.",
+      "teachingUnits": 32,
+      "venueFormatted": "Königstraße 64, 90429 Nürnberg",
+      "venueStreet": "Königstraße 64",
+      "venueZip": "90429",
+      "venueCity": "Nürnberg",
+      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDI 18:00-21:00 ONLINE",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-12-05",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "THU",
+          "date": "2028-12-07",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-12-08",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-12-09",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-12-10",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "c7_130",
+      "shortcode": "c7",
+      "heading": "dasei2:C7 Schwerpunkte Text, Stimme, Audio **Szenisches Material generieren im Zyklusmodell - 2**",
+      "date_start": "2028-11-24 09:00:00",
+      "date_end": "2028-11-26 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Eleanora Allerdings",
+      "venue": "Institut Kineo",
+      "teasertext": "Wir arbeiten mit der Generierung von Text sowie experimentellen Umgangsweisen mit Text und Stimme (z.B. chorische Elemente) und dem Einsatz verschiedener akustischer Mittel. Zunehmend fokussieren wir auf dramaturgische Gesichtspunkte der entstehenden Inszenierung.",
+      "teachingUnits": 32,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "DO 19:00-21:00\r\nFR 09:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nDI 18:00-21:00 ONLINE",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2028-11-21",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "THU",
+          "date": "2028-11-23",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-11-24",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-11-25",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-11-26",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
       "key": "c7_18",
       "shortcode": "c7",
-      "heading": "Schwerpunkte Text, Stimme, Audio **Szenisches Material generieren im Zyklusmodell - 2**",
+      "heading": "dasei: Schwerpunkte Text, Stimme, Audio **Szenisches Material generieren im Zyklusmodell - 2**",
       "date_start": "2026-11-26 09:00:00",
       "date_end": "2026-11-29 18:00:00",
       "hasOnlineSessions": false,
@@ -2165,13 +3908,118 @@
             "2026-04-06 cleared_missing_agendalines auto-resolved on re-import"
           ]
         },
-        "updated": "2026-04-06"
+        "updated": "2026-11-30"
+      }
+    },
+    {
+      "key": "d1_100",
+      "shortcode": "d1",
+      "heading": "dasei2:D1 Einzel- und Gruppencoaching **Dein Konzept ist unsere Frage**",
+      "date_start": "2029-01-15 18:00:00",
+      "date_end": "2029-03-10 09:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "",
+      "teasertext": "Ausgehend von einem standardisierten Arbeitsraster steigst du ein in einen persönlichen Beratungsprozess. Wir fokussieren Fragen und Ziele eines Schlüsselkonzepts für deinen weiteren Werdegang als Theaterpädagog:in. Die Gruppe der Kursteilnehmer:innen unterstützt dich mit vielseitigem Feedback.",
+      "teachingUnits": 24,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "_reihe_ 6 Termine DI 18:00-21:00 _online_",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2029-01-15",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
+      }
+    },
+    {
+      "key": "d1_112",
+      "shortcode": "d1",
+      "heading": "dasei2:D1 Einzel- und Gruppencoaching **Dein Konzept ist unsere Frage**",
+      "date_start": "2029-01-15 18:00:00",
+      "date_end": "2029-03-10 09:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "",
+      "teasertext": "Ausgehend von einem standardisierten Arbeitsraster steigst du ein in einen persönlichen Beratungsprozess. Wir fokussieren Fragen und Ziele eines Schlüsselkonzepts für deinen weiteren Werdegang als Theaterpädagog:in. Die Gruppe der Kursteilnehmer:innen unterstützt dich mit vielseitigem Feedback.",
+      "teachingUnits": 24,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "_reihe_ 6 Termine DI 18:00-21:00 _online_",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2029-01-15",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
+      }
+    },
+    {
+      "key": "d2_128",
+      "shortcode": "d2",
+      "heading": "dasei2:D2 Repetitorium zu den Modulen A-C **Das Theaterpädagogische Dreieck**",
+      "date_start": "2029-03-22 08:00:00",
+      "date_end": "2029-03-25 09:00:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Burgstallmühle",
+      "teasertext": "Du hast in den Module A, B und C drei in sich stimmige Teilbereiche der Theaterpädagogik kennengelernt. Im Repetitorium führen wir uns diese zunächst noch einmal vor Augen und entdecken dann das ‚Theaterpädagogische Dreieck‘ - die Zusammenhänge und Unterschiede zwischen A, B und C.",
+      "teachingUnits": 24,
+      "venueFormatted": "Burgstallmühle 1, Voggendorf (bei Bechhofen), 91572 Burgstallmühle / Voggendorf",
+      "venueStreet": "Burgstallmühle 1, Voggendorf (bei Bechhofen)",
+      "venueZip": "91572",
+      "venueCity": "Burgstallmühle / Voggendorf",
+      "schedule": "SA-DI",
+      "agendaLines": [],
+      "meta": {
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_agendalines auto-detected during import"
+          ],
+          "next_action": "review"
+        }
       }
     },
     {
       "key": "d2_13",
       "shortcode": "d2",
-      "heading": "Repetitorium zu den Modulen A-C **Das Theaterpädagogische Dreieck**",
+      "heading": "dasei: Repetitorium zu den Modulen A-C **Das Theaterpädagogische Dreieck**",
       "date_start": "2027-04-08 19:00:00",
       "date_end": "2027-04-11 15:00:00",
       "hasOnlineSessions": false,
@@ -2217,7 +4065,166 @@
       ],
       "meta": {
         "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "updated": "2026-11-30"
+      }
+    },
+    {
+      "key": "d2_143",
+      "shortcode": "d2",
+      "heading": "dasei2:D2 Repetitorium zu den Modulen A-C **Das Theaterpädagogische Dreieck**",
+      "date_start": "2029-03-09 18:00:00",
+      "date_end": "2029-03-11 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Mue: Stachus",
+      "teasertext": "Du hast in den Module A, B und C drei in sich stimmige Teilbereiche der Theaterpädagogik kennengelernt. Im Repetitorium führen wir uns diese zunächst noch einmal vor Augen und entdecken dann das ‚Theaterpädagogische Dreieck‘ - die Zusammenhänge und Unterschiede zwischen A, B und C.",
+      "teachingUnits": 24,
+      "venueFormatted": "München",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2029-03-06",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2029-03-09",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2029-03-10",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2029-03-11",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "d4_114",
+      "shortcode": "d4",
+      "heading": "dasei2:D4 Drei Konzepte mit Jugendlichen und Fachkräften **Alles eine Frage der Anleitung?**",
+      "date_start": "2029-10-06 09:15:00",
+      "date_end": "2029-10-07 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Tanzerei",
+      "teasertext": "Die Anforderungen an Theaterpädagog:innen in der Arbeit mit Jugendlichen sind so vielschichtig wie die Zielgruppe selber.\r\nIm steten Wechselspiel von Widerstand und Flow, Genderfragen, Vertrauen und Abgrenzung erproben wir jeweils ein Animations-, Moderations- und Inszenierungs-Konzept. \r\nAbschließend fragen wir nach der Übertragbarkeit der gewonnenen Erkenntnisse auf das Spektrum der beruflichen Bildung.",
+      "teachingUnits": 24,
+      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
+      "venueStreet": "Kaiserstr. 177",
+      "venueZip": "90763",
+      "venueCity": "Nürnberg/Fürth",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2029-10-05",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2029-10-06",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2029-10-07",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2029-10-09",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "d4_135",
+      "shortcode": "d4",
+      "heading": "dasei2:D4 Drei Konzepte mit Jugendlichen und Fachkräften **Alles eine Frage der Anleitung?**",
+      "date_start": "2029-09-29 09:15:00",
+      "date_end": "2029-09-30 15:00:00",
+      "hasOnlineSessions": true,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "Institut Kineo",
+      "teasertext": "Die Anforderungen an Theaterpädagog:innen in der Arbeit mit Jugendlichen sind so vielschichtig wie die Zielgruppe selber.\r\nIm steten Wechselspiel von Widerstand und Flow, Genderfragen, Vertrauen und Abgrenzung erproben wir jeweils ein Animations-, Moderations- und Inszenierungs-Konzept. \r\nAbschließend fragen wir nach der Übertragbarkeit der gewonnenen Erkenntnisse auf das Spektrum der beruflichen Bildung.",
+      "teachingUnits": 24,
+      "venueFormatted": "Schwanthalerstraße 91, 80336 München",
+      "venueStreet": "Schwanthalerstraße 91",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "FRI",
+          "date": "2029-09-28",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2029-09-29",
+          "startTime": "09:15",
+          "endTime": "18:15"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2029-09-30",
+          "startTime": "09:00",
+          "endTime": "15:00"
+        },
+        {
+          "type": "Session",
+          "provider": "Microsoft Teams",
+          "weekday": "TUE",
+          "date": "2029-10-02",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
@@ -2348,6 +4355,43 @@
       }
     },
     {
+      "key": "dp_123",
+      "shortcode": "dp",
+      "heading": "dasei2:DP **Praktische Prüfung**",
+      "date_start": "2029-03-01 09:00:00",
+      "date_end": "2029-07-01 09:00:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei2",
+      "instructor": "Hans Dönitz",
+      "venue": "",
+      "teasertext": "",
+      "teachingUnits": 10,
+      "venueFormatted": "",
+      "venueStreet": "",
+      "venueZip": "",
+      "venueCity": "",
+      "schedule": "_individuell_ | individueller Prozess (im Rahmen D2-D4)",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "weekday": "THU",
+          "date": "2029-03-01",
+          "startTime": "09:00",
+          "endTime": "09:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30",
+        "issues": {
+          "resolved": false,
+          "log": [
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
+      }
+    },
+    {
       "key": "e1_1",
       "shortcode": "e1",
       "heading": "Das Format Seminarwoche **Dicht an der Grenze**",
@@ -2412,82 +4456,16 @@
       }
     },
     {
-      "key": "e2_69",
-      "shortcode": "e2",
-      "heading": "Workshop- und Kursformat **Offene Themen - offene Gruppen?**",
-      "date_start": "2027-01-06 14:00:00",
-      "date_end": "2027-01-10 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Hans Dönitz",
-      "venue": "Tanzerei",
-      "teasertext": "Im zweiten Block startet die Gruppe mit didaktischen Übungen zur Kurs- und Workshopkonzeption. Anschließend bearbeiten die Ausbildungsteilnehmenden zwei der wichtigsten Kurzformen der szenischen Themenarbeit. Während der eintägige Workshop oft eine thematische Initiierung leistet, wird der fortlaufende Kurs oft z.B. arbeitsbegleitend zur fortdauernden Etablierung eines Reflexionsrahmens eingesetzt.",
-      "teachingUnits": 48,
-      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
-      "venueStreet": "Kaiserstr. 177",
-      "venueZip": "90763",
-      "venueCity": "Nürnberg/Fürth",
-      "schedule": "MI: 14:00-20:00\r\nDO: 09:00-18:30\r\nFR: 09:00–18:30\r\nSA: 09:00-18:30\r\nSO: 09:00-15:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "WED",
-          "date": "2027-01-06",
-          "startTime": "14:00",
-          "endTime": "20:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "THU",
-          "date": "2027-01-07",
-          "startTime": "09:00",
-          "endTime": "18:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2027-01-08",
-          "startTime": "09:00",
-          "endTime": "18:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2027-01-09",
-          "startTime": "09:00",
-          "endTime": "18:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2027-01-10",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "issues": {
-          "resolved": true,
-          "log": [
-            "2026-04-05 missing_agendalines auto-detected during import",
-            "2026-04-06 cleared_missing_agendalines auto-resolved on re-import"
-          ]
-        },
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "h1_73",
-      "shortcode": "h1",
-      "heading": "Physisches Theater: Terminologie und Konzepte **Das Vokabular**",
-      "date_start": "2027-07-02 19:00:00",
-      "date_end": "2027-07-04 15:00:00",
+      "key": "f1_79",
+      "shortcode": "f1",
+      "heading": "dasei: Dokumentarisches Theater: Konzepte und Prinzipien **Hinschauen und Hinhören**",
+      "date_start": "2028-06-30 19:00:00",
+      "date_end": "2028-07-02 15:00:00",
       "hasOnlineSessions": false,
       "homedomain": "dasei",
       "instructor": "Eleanora Allerdings",
       "venue": "Mue: H-Lingg",
-      "teasertext": "Wie geht das? Atmosphären, Bilder, Geschichten entstehen lassen nur mit Körper, Raum, Bewegung. Welche Beschränkungen erlegt uns das auf, welche Freiheiten verschafft es uns? Wir untersuchen Begriffe, die Bewegung beschreiben, anweisen oder hervorlocken und beschäftigen uns mit verschiedenen Konzepten zeitgenössischen physischen Theaters.",
+      "teasertext": "Die physisch-konkrete Recherche bildet den Ausgangspunkt des dokumentarischen Theaters. Du erlebst grundsätzliche Wege, wie die Begegnung mit Menschen, Materialien und Orten szenische Darstellungen und Reflexionen inspiriert. Wir setzen uns mit verschiedenen Möglichkeiten von Dokumentation auseinander (Audio, Video, teilnehmende Beobachtung) und entscheiden das Thema der Inszenierung.",
       "teachingUnits": 24,
       "venueFormatted": "Lachdach Atelier, Hermann-Lingg-Str. 2 / 3. Stock, 80336 München",
       "venueStreet": "Lachdach Atelier, Hermann-Lingg-Str. 2 / 3. Stock",
@@ -2498,35 +4476,120 @@
         {
           "type": "Session",
           "weekday": "FRI",
-          "date": "2027-07-02",
+          "date": "2028-06-30",
           "startTime": "19:00",
           "endTime": "21:30"
         },
         {
           "type": "Session",
           "weekday": "SAT",
-          "date": "2027-07-03",
+          "date": "2028-07-01",
           "startTime": "09:00",
           "endTime": "18:00"
         },
         {
           "type": "Session",
           "weekday": "SUN",
-          "date": "2027-07-04",
+          "date": "2028-07-02",
           "startTime": "09:00",
           "endTime": "15:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "created": "2026-11-30"
+      }
+    },
+    {
+      "key": "f2_81",
+      "shortcode": "f2",
+      "heading": "dasei: Dokumentarisches Theater: Szenische Dokum. **Auf den Punkt bringen**",
+      "date_start": "2028-09-02 09:00:00",
+      "date_end": "2028-09-10 18:00:00",
+      "hasOnlineSessions": false,
+      "homedomain": "dasei",
+      "instructor": "Eleanora Allerdings",
+      "venue": "Mue: H-Lingg",
+      "teasertext": "Wir sichten das zusammengetragene Material, setzen es in Beziehung und suchen nach Übertragungen in szenische Formen. Gleichzeitig kümmern wir uns um weitere Quellen und kontrastierende Perspektiven.\r\nInhalte und Formen werden collagiert, bis sich neue, überraschende Sicht-, und Leseweisen auftun. In  Impulsreferaten verschaffen wir uns einen Überblick über das dokumentarische Theater der Vergangenheit und Gegenwart und setzen uns mit Grundsatzfragen des dokumentarischen Theaters auseinander.",
+      "teachingUnits": 92,
+      "venueFormatted": "Lachdach Atelier, Hermann-Lingg-Str. 2 / 3. Stock, 80336 München",
+      "venueStreet": "Lachdach Atelier, Hermann-Lingg-Str. 2 / 3. Stock",
+      "venueZip": "80336",
+      "venueCity": "München",
+      "schedule": "_anfrage_",
+      "agendaLines": [
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-09-02",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-09-03",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "MON",
+          "date": "2028-09-04",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "TUE",
+          "date": "2028-09-05",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "WED",
+          "date": "2028-09-06",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "THU",
+          "date": "2028-09-07",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "FRI",
+          "date": "2028-09-08",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2028-09-09",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2028-09-10",
+          "startTime": "09:00",
+          "endTime": "18:00"
+        }
+      ],
+      "meta": {
+        "created": "2026-11-30"
       }
     },
     {
       "key": "h2_19",
       "shortcode": "h2",
-      "heading": "Physisches Theater: Physisch inszenieren **Denken in Bewegung**",
-      "date_start": "2027-09-05 09:00:00",
+      "heading": "dasei: Physisches Theater: Physisch inszenieren **Denken in Bewegung**",
+      "date_start": "2027-09-08 09:00:00",
       "date_end": "2027-09-12 19:00:00",
       "hasOnlineSessions": false,
       "homedomain": "dasei",
@@ -2570,6 +4633,20 @@
         },
         {
           "type": "Session",
+          "weekday": "WED",
+          "date": "2027-09-08",
+          "startTime": "09:00",
+          "endTime": "19:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "THU",
+          "date": "2027-09-09",
+          "startTime": "09:00",
+          "endTime": "19:00"
+        },
+        {
+          "type": "Session",
           "weekday": "THU",
           "date": "2027-09-09",
           "startTime": "09:00",
@@ -2584,8 +4661,29 @@
         },
         {
           "type": "Session",
+          "weekday": "FRI",
+          "date": "2027-09-10",
+          "startTime": "09:00",
+          "endTime": "19:00"
+        },
+        {
+          "type": "Session",
           "weekday": "SAT",
           "date": "2027-09-11",
+          "startTime": "09:00",
+          "endTime": "19:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SAT",
+          "date": "2027-09-11",
+          "startTime": "09:00",
+          "endTime": "19:00"
+        },
+        {
+          "type": "Session",
+          "weekday": "SUN",
+          "date": "2027-09-12",
           "startTime": "09:00",
           "endTime": "19:00"
         },
@@ -2606,200 +4704,51 @@
             "2026-04-06 cleared_missing_agendalines auto-resolved on re-import"
           ]
         },
-        "updated": "2026-04-06"
+        "updated": "2026-11-30"
       }
     },
     {
-      "key": "k2_72",
-      "shortcode": "k2",
-      "heading": "Theorie und Geschichte der Theaterpädagogik **War 1789 der Anfang?**",
-      "date_start": "2027-04-30 18:00:00",
-      "date_end": "2027-05-02 12:00:00",
-      "hasOnlineSessions": true,
-      "homedomain": "dasei",
-      "instructor": "Hans Dönitz",
-      "venue": "",
-      "teasertext": "Rund um die Franz. Revolution und den Fall der Mauer 200 Jahre später haben sich in Europa entscheidende Bewegungen geformt, die maßgeblich auch auf die entstehende Theaterpädagogik eingewirkt haben.",
-      "teachingUnits": 24,
-      "venueFormatted": "",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "",
-      "schedule": "FR 18:00-21:00 _online_\r\nSA 09:00-12:00 _online_\r\nSO 09:00-12:00 _online_\r\nDI 18:00-21:00 _online_",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "FRI",
-          "date": "2027-04-30",
-          "startTime": "18:00",
-          "endTime": "21:00",
-          "locationHint": "Online"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "SAT",
-          "date": "2027-05-01",
-          "startTime": "09:00",
-          "endTime": "12:00",
-          "locationHint": "Online"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "SUN",
-          "date": "2027-05-02",
-          "startTime": "09:00",
-          "endTime": "12:00",
-          "locationHint": "Online"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "TUE",
-          "startTime": "18:00",
-          "endTime": "21:00",
-          "locationHint": "Online"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "k3_74",
-      "shortcode": "k3",
-      "heading": "Management theaterpädagogischer Formate und Projekte **Eine Woche hat 7 Tage**",
-      "date_start": "2027-07-16 18:00:00",
-      "date_end": "2027-07-18 15:00:00",
+      "key": "k5_77",
+      "shortcode": "k5",
+      "heading": "dasei: Dschungelcamp zur theaterpäd. Freiberuflichkeit **Einfach Kleinunternehmer:in?**",
+      "date_start": "2028-06-23 17:00:00",
+      "date_end": "2028-06-25 15:00:00",
       "hasOnlineSessions": false,
       "homedomain": "dasei",
       "instructor": "Hans Dönitz",
       "venue": "Tanzerei",
-      "teasertext": "Wir bilden aufbauend auf den drei Grundgrößen Kurs-, Projekt- und Workshopformat klare Abläufe des Entscheidens und Organisierens.",
+      "teasertext": "Ausgehend von der Frage der Rechnungstellung nehmen wir eine grundlegende Statusklärung vor.",
       "teachingUnits": 24,
       "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
       "venueStreet": "Kaiserstr. 177",
       "venueZip": "90763",
       "venueCity": "Nürnberg/Fürth",
-      "schedule": "FR 18:00-21:30\r\nSA 8:45-18:00\r\nSO 8:45-15:00",
+      "schedule": "FR 17:00-21:30\nSA 9:00-18:00\nSO 9:00-15:00",
       "agendaLines": [
         {
           "type": "Session",
           "weekday": "FRI",
-          "date": "2027-07-16",
-          "startTime": "18:00",
-          "endTime": "21:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2027-07-17",
-          "startTime": "08:45",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2027-07-18",
-          "startTime": "08:45",
-          "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "k4_75",
-      "shortcode": "k4",
-      "heading": "Lektüre-Seminar Theaterpädagogische Didaktik **Das didaktische Dreieck**",
-      "date_start": "2028-01-21 17:00:00",
-      "date_end": "2028-01-23 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Hans Dönitz",
-      "venue": "Nbg: freie Szene",
-      "teasertext": "Wir gehen zurück in die 3 Module A-B-C der Grundlagenbildung, verbinden sie mit dem TZI-Modell zur Gruppendynamik und stellen Bezüge zur allgemeinen deutschsprachigen Theorie der Theaterpädagogik her.",
-      "teachingUnits": 24,
-      "venueFormatted": "Gibitzenhofstr. 62, Hinterhaus, 2.OG, Nürnberg",
-      "venueStreet": "Gibitzenhofstr. 62, Hinterhaus, 2.OG",
-      "venueZip": "",
-      "venueCity": "Nürnberg",
-      "schedule": "FR 17:00-21:30\r\nSA 8:45-18:00\r\nSO 8:45-15:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2028-01-21",
+          "date": "2028-06-23",
           "startTime": "17:00",
           "endTime": "21:30"
         },
         {
           "type": "Session",
           "weekday": "SAT",
-          "date": "2028-01-22",
-          "startTime": "08:45",
+          "date": "2028-06-24",
+          "startTime": "09:00",
           "endTime": "18:00"
         },
         {
           "type": "Session",
           "weekday": "SUN",
-          "date": "2028-01-23",
-          "startTime": "08:45",
+          "date": "2028-06-25",
+          "startTime": "09:00",
           "endTime": "15:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "k6_84",
-      "shortcode": "k6",
-      "heading": "Websites in der Theaterpädagogik **Digitale Infrastruktur**",
-      "date_start": "2027-09-21 18:00:00",
-      "date_end": "2027-12-14 09:00:00",
-      "hasOnlineSessions": true,
-      "homedomain": "dasei",
-      "instructor": "Hans Dönitz",
-      "venue": "",
-      "teasertext": "Vor Kurzem noch wie ‚Aufkleber‘ im Internet platzierte Websites entwickeln sich zum Dreh- und Angelpunkt einer zeitgemäßen Professionalität.",
-      "teachingUnits": 24,
-      "venueFormatted": "",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "",
-      "schedule": "8 Termine online je 3h DI 18:00-21:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "TUE",
-          "date": "2027-09-21",
-          "startTime": "18:00",
-          "endTime": "21:00"
-        },
-        {
-          "type": "Info",
-          "locationHint": "Details auf Anfrage"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "issues": {
-          "resolved": true,
-          "log": [
-            "2026-04-05 missing_end_time auto-detected during import",
-            "2026-04-06 added Info line \"Details auf Anfrage\" for remaining sessions; locked"
-          ]
-        },
-        "updated": "2026-04-06",
-        "locked": true
+        "created": "2026-11-30"
       }
     },
     {
@@ -2840,103 +4789,6 @@
           "date": "2026-05-17",
           "startTime": "09:00",
           "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "la_92",
-      "shortcode": "la",
-      "heading": "Anfänge verstehen und gestalten **Thematische Warm Ups**",
-      "date_start": "2028-03-17 19:00:00",
-      "date_end": "2028-03-19 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Cornelia Jung",
-      "venue": "Tanzerei",
-      "teasertext": "Anfänge sind emotional anstrengend und bedürfen bewusster Gestaltung, um kreative Gruppenprozesse in Gang zu bringen. Das Seminar befasst sich mit den spezifischen Herausforderungen klassischer Anfangssituationen in der Theaterarbeit.",
-      "teachingUnits": 21,
-      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
-      "venueStreet": "Kaiserstr. 177",
-      "venueZip": "90763",
-      "venueCity": "Nürnberg/Fürth",
-      "schedule": "FR 19:00-21:30\r\nSA 09:00-18:00\r\nSO 09:00-15:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2028-03-17",
-          "startTime": "19:00",
-          "endTime": "21:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2028-03-18",
-          "startTime": "09:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2028-03-19",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "lb_44",
-      "shortcode": "lb",
-      "heading": "Wie der Prozess zum Ergebnis wird **3 Impros mit Elementarer Animation**",
-      "date_start": "2027-04-24 09:15:00",
-      "date_end": "2027-04-25 15:00:00",
-      "hasOnlineSessions": true,
-      "homedomain": "dasei",
-      "instructor": "Hans Dönitz",
-      "venue": "Tanzerei",
-      "teasertext": "Wir wiederholen zunächst Grundlagen der Elementaren Animation. Anschließend lernen wir am Beispiel von drei bekannten Endlos-Spielen aus dem Improtheater, wie wir schrittweise eine Dauer-Improvisation etablieren. Geeignet für verschiedenste Zielgruppen.",
-      "teachingUnits": 24,
-      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
-      "venueStreet": "Kaiserstr. 177",
-      "venueZip": "90763",
-      "venueCity": "Nürnberg/Fürth",
-      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2027-04-24",
-          "startTime": "09:15",
-          "endTime": "18:15"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2027-04-25",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "FRI",
-          "startTime": "18:00",
-          "endTime": "20:00"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "TUE",
-          "startTime": "18:00",
-          "endTime": "21:00"
         }
       ],
       "meta": {
@@ -3006,58 +4858,6 @@
       }
     },
     {
-      "key": "ld_90",
-      "shortcode": "ld",
-      "heading": "Das Zwei Kreise-Modell in der Anwendung **Elementare Animation im Praxisfeld**",
-      "date_start": "2028-04-29 09:15:00",
-      "date_end": "2028-04-30 15:00:00",
-      "hasOnlineSessions": true,
-      "homedomain": "dasei",
-      "instructor": "Hans Dönitz",
-      "venue": "Tanzerei",
-      "teasertext": "Wir erspielen uns drei Animations-Konzepte der Elementaren Animation und diskutieren die Anwendungsmöglichkeiten:\r\n• das Bauernhof-Spiel für Kinder im Übergang von Krippe zu Kindergarten\r\n• Jugendliche machen Hip-Hop-Theater\r\n• Einstiegsanimation aus dem Bereich Fachkräfte & Unternehmenstheater",
-      "teachingUnits": 24,
-      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
-      "venueStreet": "Kaiserstr. 177",
-      "venueZip": "90763",
-      "venueCity": "Nürnberg/Fürth",
-      "schedule": "FR 18:00-20:00 online\r\nSA 09:15-18:15\r\nSO 09:00-15:00\r\nDI 18:00-21:00 online",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2028-04-29",
-          "startTime": "09:15",
-          "endTime": "18:15"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2028-04-30",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "FRI",
-          "startTime": "18:00",
-          "endTime": "20:00"
-        },
-        {
-          "type": "Session",
-          "provider": "Microsoft Teams",
-          "weekday": "TUE",
-          "startTime": "18:00",
-          "endTime": "21:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
       "key": "lh_7",
       "shortcode": "lh",
       "heading": "Čojč Pädagogik Diversität **Čojč Pädagogik: Diversität und gesellschaftliche Bildung**",
@@ -3110,141 +4910,40 @@
       }
     },
     {
-      "key": "lr_52",
-      "shortcode": "lr",
-      "heading": "Methodenworkshop zur Rollenerarbeitung **eine Rolle - viele Gesichter**",
-      "date_start": "2026-12-11 19:00:00",
-      "date_end": "2026-12-13 15:00:00",
+      "key": "p4_78",
+      "shortcode": "p4",
+      "heading": "dasei: Individuelle Lektüre- und Konzeptarbeit **Prüfungsvorbereitung**",
+      "date_start": "2028-06-30 09:00:00",
+      "date_end": "2028-07-23 09:00:00",
       "hasOnlineSessions": false,
       "homedomain": "dasei",
-      "instructor": "Cornelia Jung",
+      "instructor": "",
       "venue": "",
-      "teasertext": "Der Workshop unternimmt den Versuch, sich vermeintlich sperriger (Schul-)Lektüre inszenatorisch zu nähern. Die Erprobung unterschiedlicher Techniken der Rolleneinfühlung sowie postdramatische Zugänge zur Rolle zu schaffen, sind Kernziele des Workshops. Wie finde ich das Grundthema einer Figur? Wie kann ich ihre Eigenschaften, ihre Emotionen, Macken herausarbeiten und im nächsten Schritt abstrakt, choreographisch oder szenographisch bearbeiten?",
-      "teachingUnits": 24,
+      "teasertext": "Die Vorbereitung der praktischen Prüfung erfolgt in Einzelarbeit, die theoretische Prüfung wird in Kleingruppen abgenommen (und möglichst auch vorbereitet). Für die Prüfungsvorbereitung sind genau 4 Wochen Zeit, davon dient 1 Woche der Eingrenzung und Definition der Aufgabenstellung (im Gespräch mit der Ausbildungsleitung).",
+      "teachingUnits": 90,
       "venueFormatted": "",
       "venueStreet": "",
       "venueZip": "",
       "venueCity": "",
-      "schedule": "FR 19:00-21:30\r\nSA 09:00-18:00\r\nSO 09:00-15:00",
+      "schedule": "_individuell_ | Vereinbarung von Coaching-Kleingruppen-Terminen (pro Person Teilnahme in 2 Terminen)",
       "agendaLines": [
         {
           "type": "Session",
           "weekday": "FRI",
-          "date": "2026-12-11",
-          "startTime": "19:00",
-          "endTime": "21:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2026-12-12",
+          "date": "2028-06-30",
           "startTime": "09:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2026-12-13",
-          "startTime": "09:00",
-          "endTime": "15:00"
+          "endTime": "09:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "p1_85",
-      "shortcode": "p1",
-      "heading": "Mitwirkung und selbstverantwortete Erkundungen im Praxisfeld **Erfahrungen im Praxisfeld**",
-      "date_start": "2027-09-15 09:00:00",
-      "date_end": "2028-06-09 09:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "",
-      "venue": "",
-      "teasertext": "Praktikum, Assistenz, Mitarbeit, freiberufliche Projekte (Bescheinigung mit Gutachten erforderlich)",
-      "teachingUnits": 150,
-      "venueFormatted": "",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "",
-      "schedule": "",
-      "agendaLines": [],
-      "meta": {
-        "created": "2026-04-05",
+        "created": "2026-11-30",
         "issues": {
-          "resolved": true,
+          "resolved": false,
           "log": [
-            "2026-04-05 missing_agendalines auto-detected during import",
-            "2026-04-06 locked by human — no sessions by nature"
-          ]
-        },
-        "updated": "2026-04-05",
-        "locked": true
-      }
-    },
-    {
-      "key": "p2_86",
-      "shortcode": "p2",
-      "heading": "abschließendes selbstverantwortetes Praxisprojekt mit einer Zielgruppe im Kurs-, Workshop- oder Projektformat **Eigenes Praxisprojekt**",
-      "date_start": "2027-09-15 09:00:00",
-      "date_end": "2028-06-11 09:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "",
-      "venue": "",
-      "teasertext": "Das eigene Praxisfeld soll möglichst in den letzten 1,5 Jahren vor BuT-Prüfung angesetzt werden (optimal: Start nach Termin K1). Ein in der Grundstufe bereits angelegtes Projekt kann aufgegriffen und fortgesetzt werden.",
-      "teachingUnits": 110,
-      "venueFormatted": "",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "",
-      "schedule": "",
-      "agendaLines": [],
-      "meta": {
-        "created": "2026-04-05",
-        "issues": {
-          "resolved": true,
-          "log": [
-            "2026-04-05 missing_agendalines auto-detected during import",
-            "2026-04-06 locked by human — no sessions by nature"
-          ]
-        },
-        "updated": "2026-04-05",
-        "locked": true
-      }
-    },
-    {
-      "key": "p3_76",
-      "shortcode": "p3",
-      "heading": "fachtheoretische Ausarbeitung zu einem selbstgestellten Thema 30-40 S. (Abgabefrist) **Abschlussarbeit**",
-      "date_start": "2028-05-10 09:00:00",
-      "date_end": "2028-05-10 09:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "",
-      "venue": "",
-      "teasertext": "",
-      "teachingUnits": 40,
-      "venueFormatted": "",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "",
-      "schedule": "",
-      "agendaLines": [],
-      "meta": {
-        "created": "2026-04-05",
-        "issues": {
-          "resolved": true,
-          "log": [
-            "2026-04-05 missing_agendalines auto-detected during import",
-            "2026-04-06 locked by human — no sessions by nature"
-          ]
-        },
-        "updated": "2026-04-05",
-        "locked": true
+            "2026-11-30 missing_end_time auto-detected during import"
+          ],
+          "next_action": "review"
+        }
       }
     },
     {
@@ -3314,91 +5013,6 @@
       }
     },
     {
-      "key": "r1_80",
-      "shortcode": "r1",
-      "heading": "Theoretische Grundlagen **Profilkolloquium 1**",
-      "date_start": "2027-02-19 19:00:00",
-      "date_end": "2027-02-21 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Rosalin Hertrich",
-      "venue": "Mue: Stachus",
-      "teasertext": "Erste Theorieimpulse verorten die Theaterpraxis in Diskursen rund um Gender-, Identitäts- und Machtfragen. Auch das Verhältnis von Kunst und Alltag in der Theaterpädagogik ist zentral für die reflexive Auseinandersetzung in diesem Lektüreseminar.",
-      "teachingUnits": 21,
-      "venueFormatted": "München",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "München",
-      "schedule": "FR 19:00-21:30\r\nSA 09:00-18:00\r\nSO 09:00-15:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2027-02-19",
-          "startTime": "19:00",
-          "endTime": "21:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2027-02-20",
-          "startTime": "09:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2027-02-21",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "r2_82",
-      "shortcode": "r2",
-      "heading": "Coaching im Monatsturnus **Online Profiltreffen**",
-      "date_start": "2027-02-25 19:00:00",
-      "date_end": "2027-10-31 08:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Rosalin Hertrich",
-      "venue": "",
-      "teasertext": "Einmal im Monat findet online der Jour Fixe statt. Die Teilnehmenden des Profils treffen sich begleitend zu den Seminaren. Hier klären wir organisatorische Fragen, geben Inputs zu theoretischen Rahmungen und es ist Zeit für offenen Austausch & Lektüretreffen. Zentral stehen aber auch Beratungsprozesse zu Themen wie Anleitungsprüfung, Praxisprojekte und Abschlussarbeit…",
-      "teachingUnits": 0,
-      "venueFormatted": "",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "",
-      "schedule": "einmal monatlich jeweils DO 19:00-21:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "THU",
-          "date": "2027-02-25",
-          "startTime": "19:00",
-          "endTime": "21:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "issues": {
-          "resolved": true,
-          "log": [
-            "2026-04-05 missing_start_time auto-detected during import",
-            "2026-04-05 missing_end_time auto-detected during import",
-            "2026-04-06 fixed: date_start→2027-02-25 per user instruction; locked"
-          ]
-        },
-        "updated": "2026-04-06",
-        "locked": true
-      }
-    },
-    {
       "key": "ra_20",
       "shortcode": "ra",
       "heading": "Ursprünge der Performance Kunst **Die Künstlerische Aktion**",
@@ -3451,101 +5065,55 @@
       }
     },
     {
-      "key": "rd_91",
-      "shortcode": "rd",
-      "heading": "Zwischen Butoh und Embodiment **Verkörperungen**",
-      "date_start": "2028-02-25 18:15:00",
-      "date_end": "2028-02-27 15:00:00",
+      "key": "rc_83",
+      "shortcode": "rc",
+      "heading": "dasei: Räume neu entdecken **Site Specific Performance**",
+      "date_start": "2028-05-19 19:00:00",
+      "date_end": "2028-05-21 15:00:00",
       "hasOnlineSessions": false,
       "homedomain": "dasei",
       "instructor": "Rosalin Hertrich",
       "venue": "Eine Welt Haus",
-      "teasertext": "In der Performance Kunst sind körperliche Grenzerfahrungen zentral. Wir begeben uns auf die Spurensuche unserer Existenz. Bilder, philosophische Überlegungen und Persönlichkeiten aus dem japanischen Butoh dienen uns als Inspirationsquelle.",
-      "teachingUnits": 21,
+      "teasertext": "Wie gewinnen wir Orte als Mitspieler? Du lernst Geschichten und Bedeutungen von Räumen zu inszenieren oder sie durch eigene Assoziationen zu verändern. Wahrnehmungstraining, Improvisationen, Tanz und interdisziplinäre Forschungen helfen uns beim Kennenlernen der Orte, beim Erkunden der Atmosphären.",
+      "teachingUnits": 24,
       "venueFormatted": "Schwanthalerstr. 80, 80336 München",
       "venueStreet": "Schwanthalerstr. 80",
       "venueZip": "80336",
       "venueCity": "München",
-      "schedule": "FR 18:15-21:30\r\nSA 09:00-18:00\r\nSO 09:00-15:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2028-02-25",
-          "startTime": "18:15",
-          "endTime": "21:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2028-02-26",
-          "startTime": "09:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2028-02-27",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "rd_93",
-      "shortcode": "rd",
-      "heading": "Zwischen Butoh und Embodiment **Verkörperungen**",
-      "date_start": "2027-06-04 19:00:00",
-      "date_end": "2027-06-06 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Cornelia Jung",
-      "venue": "Tanzerei",
-      "teasertext": "In der Performance Kunst sind körperliche Grenzerfahrungen zentral. Wir begeben uns auf die Spurensuche unserer Existenz. Bilder, philosophische Überlegungen und Persönlichkeiten aus dem japanischen Butoh dienen uns als Inspirationsquelle.",
-      "teachingUnits": 21,
-      "venueFormatted": "Kaiserstr. 177, 90763 Nürnberg/Fürth",
-      "venueStreet": "Kaiserstr. 177",
-      "venueZip": "90763",
-      "venueCity": "Nürnberg/Fürth",
       "schedule": "FR 19:00-21:30\r\nSA 09:00-18:00\r\nSO 09:00-15:00",
       "agendaLines": [
         {
           "type": "Session",
           "weekday": "FRI",
-          "date": "2027-06-04",
+          "date": "2028-05-19",
           "startTime": "19:00",
           "endTime": "21:30"
         },
         {
           "type": "Session",
           "weekday": "SAT",
-          "date": "2027-06-05",
+          "date": "2028-05-20",
           "startTime": "09:00",
           "endTime": "18:00"
         },
         {
           "type": "Session",
           "weekday": "SUN",
-          "date": "2027-06-06",
+          "date": "2028-05-21",
           "startTime": "09:00",
           "endTime": "15:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "created": "2026-11-30"
       }
     },
     {
-      "key": "t1_89",
+      "key": "t1_46",
       "shortcode": "t1",
-      "heading": "Theoretische Grundlagen **Profilkolloquium 1**",
-      "date_start": "2027-02-19 19:00:00",
-      "date_end": "2027-02-21 15:00:00",
+      "heading": "dasei: Theoretische Grundlagen **Profilkolloquium 1**",
+      "date_start": "2029-02-23 19:00:00",
+      "date_end": "2029-02-25 15:00:00",
       "hasOnlineSessions": false,
       "homedomain": "dasei",
       "instructor": "Cornelia Jung",
@@ -3561,225 +5129,41 @@
         {
           "type": "Session",
           "weekday": "FRI",
-          "date": "2027-02-19",
+          "date": "2029-02-23",
           "startTime": "19:00",
           "endTime": "21:30"
         },
         {
           "type": "Session",
           "weekday": "SAT",
-          "date": "2027-02-20",
+          "date": "2029-02-24",
           "startTime": "09:00",
           "endTime": "18:00"
         },
         {
           "type": "Session",
           "weekday": "SUN",
-          "date": "2027-02-21",
+          "date": "2029-02-25",
           "startTime": "09:00",
           "endTime": "15:00"
         }
       ],
       "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "t2_87",
-      "shortcode": "t2",
-      "heading": "Coaching-Turnus **Online Profiltreffen**",
-      "date_start": "2027-02-23 18:00:00",
-      "date_end": "2027-10-30 09:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Cornelia Jung",
-      "venue": "",
-      "teasertext": "Alle zwei Monate findet online der Jour Fixe statt. Die Teilnehmenden des Profils treffen sich begleitend zu den Seminaren. Hier klären wir organisatorische Fragen, geben Inputs zu theoretischen Rahmungen und es ist Zeit für offenen Austausch & Lektüretreffen. Zentral stehen aber auch Beratungsprozesse zu Themen wie Anleitungsprüfung, Praxisprojekte und Abschlussarbeit…",
-      "teachingUnits": 12,
-      "venueFormatted": "",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "",
-      "schedule": "_info_ alle 6 Wochen jeweils Dienstag 18:00-19:30",
-      "agendaLines": [
-        {
-          "type": "Info",
-          "date": "2027-02-22"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "issues": {
-          "resolved": true,
-          "log": [
-            "2026-04-05 missing_agendalines auto-detected during import",
-            "2026-04-06 cleared_missing_agendalines auto-resolved on re-import",
-            "2026-04-06 missing_start_time auto-detected during import",
-            "2026-04-06 missing_end_time auto-detected during import",
-            "2026-04-06 fixed: date_start→2027-02-23 18:00 per user instruction (schedule: DI 18:00-19:30); locked"
-          ]
-        },
-        "updated": "2026-04-06",
-        "locked": true
-      }
-    },
-    {
-      "key": "ta_67",
-      "shortcode": "ta",
-      "heading": "Profilprojekt 1: Animative Regie **Der Animationstag**",
-      "date_start": "2027-05-06 16:00:00",
-      "date_end": "2027-05-09 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Cornelia Jung",
-      "venue": "Nbg: freie Szene",
-      "teasertext": "Vorbereitung und Durchführung eines Animationstags in der Grundschule. Entwicklung eines weiterführenden Konzepts. Im Fokus des Kurses steht die Einfühlung in die zu animierende Zielgruppe. Es gilt, die Begegnung mit den Kindern so zu gestalten, dass auch in kurzer Zeit ein Erlebnis mit dem Thema des Theaterprojektes ermöglicht werden kann. Im weiteren Verlauf wird das Konzept des Vier-Tage-Modells theoretisch eingeführt. Darauf aufbauend und mit Blick für die Zielgruppe konzipierst und erprobst du Einstiegseinheiten für die Theaterprojektwoche TB.",
-      "teachingUnits": 36,
-      "venueFormatted": "Gibitzenhofstr. 62, Hinterhaus, 2.OG, Nürnberg",
-      "venueStreet": "Gibitzenhofstr. 62, Hinterhaus, 2.OG",
-      "venueZip": "",
-      "venueCity": "Nürnberg",
-      "schedule": "DO 16:00-19:00\r\nFR 08:00-18:00\r\nSA 09:00-18:00\r\nSO 09:00-15:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "THU",
-          "date": "2027-05-06",
-          "startTime": "16:00",
-          "endTime": "19:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2027-05-07",
-          "startTime": "08:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2027-05-08",
-          "startTime": "09:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2027-05-09",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "tb_68",
-      "shortcode": "tb",
-      "heading": "Profilprojekt 1: Animative Regie **TSEE - Das 4-Tage-Modell**",
-      "date_start": "2027-06-28 08:00:00",
-      "date_end": "2027-07-02 16:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Cornelia Jung",
-      "venue": "",
-      "teasertext": "Das im Rahmen von TA etablierte Modell wird nun umgesetzt. Du erhältst die Gelegenheit einzelne Phasen des Projektes selbst anzuleiten und dadurch in dynamischen Austausch mit der Zielgruppe zu gelangen. Rollende Planung sowie die Umsetzbarkeit methodisch-didaktischer Entscheidungen stehen im Vordergrund der Reflexionsarbeit.",
-      "teachingUnits": 62,
-      "venueFormatted": "",
-      "venueStreet": "",
-      "venueZip": "",
-      "venueCity": "",
-      "schedule": "Anreise am SOnntag abends / Zeiten auf AnFRage\r\nMO 08:00-14:00 + 16:00-19:00\r\nDI 08:00-14:00  + 16:00-19:00\r\nMI 08:00-14:00  + 16:00-19:00\r\nDO 08:00-14:00  + 16:00-19:00\r\nFR 08:00-16:00",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "MON",
-          "date": "2027-06-28",
-          "startTime": "08:00",
-          "endTime": "14:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "TUE",
-          "date": "2027-06-29",
-          "startTime": "08:00",
-          "endTime": "14:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "WED",
-          "date": "2027-06-30",
-          "startTime": "08:00",
-          "endTime": "14:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "THU",
-          "date": "2027-07-01",
-          "startTime": "08:00",
-          "endTime": "14:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2027-07-02",
-          "startTime": "08:00",
-          "endTime": "16:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
-      }
-    },
-    {
-      "key": "x1_45",
-      "shortcode": "x1",
-      "heading": "digitale Vernetzung Theaterpädagogik Bayern **Theaterpedia-Konferenz**",
-      "date_start": "2026-11-13 14:00:00",
-      "date_end": "2026-11-15 15:00:00",
-      "hasOnlineSessions": false,
-      "homedomain": "dasei",
-      "instructor": "Hans Dönitz",
-      "venue": "Mue: Viva la Danza",
-      "teasertext": "Eine Open-Space-Konferenz:\r\n- Jahrestreffen der Internet-Plattform ‚theaterpedia.org‘ zur Regional-Vernetzung Theaterpädagogik in Bayern\r\n- Gründung von Themengruppen zu theaterpedia\r\n- Hackathon (Du startest Deine Website)\r\nausgerichtet von\r\nTheaterpedia e.V. (unterstützt von: DAS Ei - Theaterpädagogisches Institut Bayern e.V.)",
-      "teachingUnits": 0,
-      "venueFormatted": "Verdi-Str. 83, München",
-      "venueStreet": "Verdi-Str. 83",
-      "venueZip": "",
-      "venueCity": "München",
-      "schedule": "FR 14:00-21:30\r\nSA 09:00-18:00\r\nSO 09:00-15:00\r\nCVJM-Hotel",
-      "agendaLines": [
-        {
-          "type": "Session",
-          "weekday": "FRI",
-          "date": "2026-11-13",
-          "startTime": "14:00",
-          "endTime": "21:30"
-        },
-        {
-          "type": "Session",
-          "weekday": "SAT",
-          "date": "2026-11-14",
-          "startTime": "09:00",
-          "endTime": "18:00"
-        },
-        {
-          "type": "Session",
-          "weekday": "SUN",
-          "date": "2026-11-15",
-          "startTime": "09:00",
-          "endTime": "15:00"
-        }
-      ],
-      "meta": {
-        "created": "2026-04-05",
-        "updated": "2026-04-06"
+        "created": "2026-11-30"
       }
     }
   ],
-  "unresolved_issues": []
+  "unresolved_issues": [
+    "a0_102",
+    "a0_124",
+    "a0_147",
+    "aa_96",
+    "az_144",
+    "bx_108",
+    "d1_100",
+    "d1_112",
+    "d2_128",
+    "dp_123",
+    "p4_78"
+  ]
 }
