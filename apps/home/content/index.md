@@ -4,8 +4,8 @@ title: Ausbildung Theaterpädagogik (BuT) in Bayern — DAS Ei München & Nürnb
 description: "Berufsbegleitende Ausbildung Theaterpädagogik (BuT) in München und Nürnberg. Fortbildung Einstiege ins Theaterspiel, Grundlagenbildung und Aufbaustufe mit BuT-Abschluss. 30 Jahre DAS Ei — Theaterpädagogisches Institut Bayern."
 heading: mit Theater Grenzen bewegen **AUSBILDUNG THEATERPÄDAGOGIK** 
 teaser: |
-  **Grundlagen Theaterpädagogik (BuT) 2026-2028**
-  **Theaterpädagoge/in (BuT) 2026-2028**
+  **Grundlagen Theaterpädagogik (BuT) 2027-2029**
+  **Theaterpädagoge/in (BuT)**
 cssclasses:
   - workshop
 start: 2024-12-06
