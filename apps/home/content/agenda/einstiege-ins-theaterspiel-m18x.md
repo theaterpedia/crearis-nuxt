@@ -1,15 +1,15 @@
 ---
 navigation: false
 navigation_highlight: /ausbildung-theaterpaedagogik/einstiege
-shortcode: m18x
+shortcode: m19x
 listAsEvent: true
-productlink: /ausbildung-theaterpaedagogik/kurs_einstiege_ins_theaterspiel?product=m18x
+productlink: /ausbildung-theaterpaedagogik/kurs_einstiege_ins_theaterspiel?product=m19x
 heading: "**Einstiege ins Theaterspiel** München + Burgstallmühle 18.4 - 7.12.2027 // Blockverlauf"
 date_start: 2027-04-18
 end: 2027-12-07
 ctype: course
 tag: course
-description: "Weiterbildung Theaterpädagogik - Kurs M18X München & Burgstallmühle: A1/A2 und A4/A5 als Seminarhaus-Blöcke auf der Burgstallmühle, A3 in München."
+description: "Weiterbildung Theaterpädagogik - Kurs M19X München & Burgstallmühle: A1/A2 und A4/A5 als Seminarhaus-Blöcke auf der Burgstallmühle, A3 in München."
 title: Einstiege ins Theaterspiel
 image:
   alt: Einstiege ins Theaterspiel — Blockseminar Burgstallmühle

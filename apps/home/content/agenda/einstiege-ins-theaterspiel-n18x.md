@@ -1,15 +1,15 @@
 ---
 navigation: false
 navigation_highlight: /ausbildung-theaterpaedagogik/einstiege
-shortcode: n18x
+shortcode: n19x
 listAsEvent: true
-productlink: /ausbildung-theaterpaedagogik/kurs_einstiege_ins_theaterspiel?product=n18x
+productlink: /ausbildung-theaterpaedagogik/kurs_einstiege_ins_theaterspiel?product=n19x
 heading: "**Einstiege ins Theaterspiel** Nürnberg + Burgstallmühle 17.4 - 14.12.2027 // Blockverlauf"
 date_start: 2027-04-17
 end: 2027-12-14
 ctype: course
 tag: course
-description: "Weiterbildung Theaterpädagogik - Kurs N18X Nürnberg & Burgstallmühle: A1/A2 und A4/A5 als Seminarhaus-Blöcke auf der Burgstallmühle, A3 in Nürnberg."
+description: "Weiterbildung Theaterpädagogik - Kurs N19X Nürnberg & Burgstallmühle: A1/A2 und A4/A5 als Seminarhaus-Blöcke auf der Burgstallmühle, A3 in Nürnberg."
 title: Einstiege ins Theaterspiel
 image:
   alt: Einstiege ins Theaterspiel — Blockseminar Burgstallmühle

@@ -1,13 +1,13 @@
 ---
 navigation: false
 navigation_highlight: /ausbildung-theaterpaedagogik/einstiege
-shortcode: n18w
+shortcode: n19w
 heading: "**Einstiege ins Theaterspiel** Nürnberg 12.6 - 14.12.2027 // Tageskursverlauf"
 date_start: 2027-06-12
 end: 2027-12-14
 ctype: course
 tag: course
-description: Weiterbildung Theaterpädagogik - Kurs N18W Nürnberg 12.6 - 14.12.2027 // Tageskursverlauf Nürnberg
+description: Weiterbildung Theaterpädagogik - Kurs N19W Nürnberg 12.6 - 14.12.2027 // Tageskursverlauf Nürnberg
 title: Einstiege ins Theaterspiel
 cssclasses:
   - course

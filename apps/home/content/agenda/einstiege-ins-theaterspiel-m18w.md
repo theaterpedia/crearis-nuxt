@@ -1,13 +1,13 @@
 ---
 navigation: false
 navigation_highlight: /ausbildung-theaterpaedagogik/einstiege
-shortcode: m18w
+shortcode: m19w
 heading: "**Einstiege ins Theaterspiel** München 13.6 - 7.12.2027 // Tageskursverlauf"
 date_start: 2027-06-13
 end: 2027-12-07
 ctype: course
 tag: course
-description: Weiterbildung Theaterpädagogik - Kurs M18W München 13.6 - 7.12.2027 // Tageskursverlauf München
+description: Weiterbildung Theaterpädagogik - Kurs M19W München 13.6 - 7.12.2027 // Tageskursverlauf München
 title: Einstiege ins Theaterspiel
 cssclasses:
   - course
