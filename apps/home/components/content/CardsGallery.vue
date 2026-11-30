@@ -108,9 +108,10 @@ const props = defineProps({
   /**
    * Blog preset: skip posts with `archived: true` (the homepage gallery sets it;
    * the blog page's own galleries keep listing archived posts).
-   * Callout params arrive as strings, hence 'true'.
+   * Callout params arrive as kebab-case strings (hide_archived=true -> hide-archived="true"),
+   * so the prop must be camelCase and accept 'true'.
    */
-  hide_archived: {
+  hideArchived: {
     type: [Boolean, String],
     default: false,
   },
@@ -164,7 +165,7 @@ const where =
   props.preset === 'agenda'
     ? [{ _path: { $ne: '/agenda/_dir' } }]
     : props.preset === 'blog'
-      ? [{ _path: { $ne: '/blog/_dir' } }, ...((props.hide_archived === true || props.hide_archived === 'true') ? [{ archived: { $ne: true } }] : [])]
+      ? [{ _path: { $ne: '/blog/_dir' } }, ...((props.hideArchived === true || props.hideArchived === 'true') ? [{ archived: { $ne: true } }] : [])]
       : []
 const query: QueryBuilderParams = {
   path: getPath(folder),
