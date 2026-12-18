@@ -1,7 +1,7 @@
 <template>
   <div>
     <NuxtLayout>
-      <DataViewDetails :product="product" :src="src" />
+      <DataViewDetails v-if="product" :product="product" :src="src" />
     </NuxtLayout>
   </div>
 </template>
@@ -21,12 +21,22 @@ const route = useRoute()
 const src = route.query.src
 
 if (typeof src !== 'string') {
-  throw new Error('The `src` query parameter is required.')
+  throw createError({ statusCode: 404, statusMessage: 'Seite nicht gefunden', fatal: true })
 }
 
 const mainMenu = useMainMenu()
 const { data: navigation } = await useAsyncData('navigation', () => fetchContentNavigation())
 const { data: product } = await useAsyncData('home', () => queryContent(src).findOne())
+
+// A renamed or removed file must not crash the stepper (it answered HTTP 500, streamline S18).
+// Old course links (newsletters, bookmarks) go to the current Einstiege offer; anything else is a 404.
+if (!product.value) {
+  if (src.startsWith('/agenda/einstiege-ins-theaterspiel-')) {
+    await navigateTo('/ausbildung-theaterpaedagogik/kurs_einstiege_ins_theaterspiel', { redirectCode: 302 })
+  } else {
+    throw createError({ statusCode: 404, statusMessage: 'Seite nicht gefunden', fatal: true })
+  }
+}
 
 mainMenu.value.navigation = navigation.value ?? []
 
