@@ -75,8 +75,10 @@ const props = defineProps({
    *
    * @default 6
    */
-  max_items: {
-    type: Number,
+  // camelCase on purpose: callout params arrive kebab-case (max_items=12 -> max-items="12"),
+  // as strings -- read through maxItemsNum below (streamline S9)
+  maxItems: {
+    type: [Number, String],
     default: 9,
   },
   /**
@@ -91,7 +93,7 @@ const props = defineProps({
   /**
    *
    */
-  custom_folder: {
+  customFolder: {
     type: String,
     required: false,
   },
@@ -118,7 +120,8 @@ const props = defineProps({
 })
 
 const card_suffix = props.preset === 'agenda' ? 'event' : 'post'
-const folder = props.custom_folder ? props.custom_folder : props.preset === 'blog' ? 'blog' : 'agenda'
+const folder = props.customFolder ? props.customFolder : props.preset === 'blog' ? 'blog' : 'agenda'
+const maxItemsNum = Number(props.maxItems) || 9
 
 const getPath = (folder: 'agenda' | 'blog' | string | undefined) => {
   if (!folder) return ''
@@ -155,8 +158,8 @@ function getGroupedEvents(list: EventContent[]): EventGroup[] {
     return dateA - dateB
   })
 
-  // Cap to max_items
-  return result.slice(0, props.max_items)
+  // Cap to maxItems
+  return result.slice(0, maxItemsNum)
 }
 
 import type { QueryBuilderParams } from '@nuxt/content'
@@ -170,7 +173,7 @@ const where =
 const query: QueryBuilderParams = {
   path: getPath(folder),
   where: where,
-  limit: (props.preset === 'agenda' && props.groupRepeating) ? 100 : props.max_items, // Need more items when grouping
+  limit: (props.preset === 'agenda' && props.groupRepeating) ? 100 : maxItemsNum, // Need more items when grouping
   sort: props.preset === 'agenda' ? [{ start: 1 }] : props.preset === 'blog' ? [{ date: -1 }] : [],
 }
 </script>
