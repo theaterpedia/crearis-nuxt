@@ -49,4 +49,4 @@ Die Fortbildung 'Einstiege ins Theaterspiel' vermittelt dazu die grundlegende D
 > - Intensivprogramm Sept bis Dez 2025 (mit Blockseminar)
 
 
-![[../agenda/einstiege-ins-theaterspiel-m18w|view="checkout"]]
+![[../agenda/einstiege-ins-theaterspiel-m19w|view="checkout"]]

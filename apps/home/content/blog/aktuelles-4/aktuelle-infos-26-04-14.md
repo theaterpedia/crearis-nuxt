@@ -60,9 +60,9 @@ Einstiege ins Theaterspiel in München und Nürnberg **AUSPROBIEREN + KURSSTART 
 >> ### ⭐ Kursstart DO 14.-SO 17. Mai
 >> Theaterpädagogik im Mai **auf der Burgstallmühle!** <br> → dann in München oder Nürnberg fortsetzen 
 >>
->> ### Frühstart M18X [>> Infos - München](https://www.dasei.eu/details?src=/agenda/einstiege-ins-theaterspiel-m18x)
+>> ### Frühstart M18X [>> Infos - München](https://www.dasei.eu/details?src=/agenda/einstiege-ins-theaterspiel-m19x)
 >>
->> ### Frühstart N18X [>> Infos - Nürnberg](https://www.dasei.eu/details?src=/agenda/einstiege-ins-theaterspiel-n18x)
+>> ### Frühstart N18X [>> Infos - Nürnberg](https://www.dasei.eu/details?src=/agenda/einstiege-ins-theaterspiel-n19x)
 >> **Frühstarter-Aktion bis 28.4:** Die ersten 4 Buchungen erhalten nur 4 statt 5 Raten!
 
 
