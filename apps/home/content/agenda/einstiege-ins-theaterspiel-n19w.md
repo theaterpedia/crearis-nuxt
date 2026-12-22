@@ -39,7 +39,7 @@ details:
    storno: |
     ### Widerruf & Storno
     - 14 Tage Widerruf
-    - Bis 10 Tage nach der Teilnahme an A4 kann die weitere Teilnahme ohne Storno gekündigt werden (Anmeldegebühr + 1 Kursrate für Teilnahme A4 werden einbehalten).
+    - Bis 10 Tage nach deinem ersten Seminar (A1 oder A4) kannst du die weitere Teilnahme ohne Stornogebühr kündigen. Einbehalten werden die Anmeldegebühr (€ 80) und die Kursrate für dieses erste Seminar.
 consulting:
   intro: Schreib uns — wir melden uns innerhalb von 2 Werktagen.
   domainCode: dasei1
