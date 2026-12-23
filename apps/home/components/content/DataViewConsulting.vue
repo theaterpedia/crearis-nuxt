@@ -184,9 +184,10 @@
               </div>
               <!-- Turn of the year 2026/27 (HP 2026-12-23): plain text, hides itself from FRI 8.1. -->
               <div v-if="showYearEndNote" class="mt-6 text-center text-neutral-700 space-y-1">
-                <p>MI 30.12. 18:00–20:00 · DI 5.1. 17:00–19:00 <span class="text-neutral-500">(jeweils auf Anfrage per E-Mail)</span></p>
-                <p>Online-Teaser DO 7.1. abends</p>
-                <p>Reguläre Beratung wieder ab FR 8.1.</p>
+                <p>Telefonische Beratung zwischen den Jahren, auf Anfrage per E-Mail:</p>
+                <p>Mi 30.12., 18–20 Uhr (Anfrage bis Mo 28.12.)</p>
+                <p>Di 5.1., 17–19 Uhr (Anfrage bis So 3.1.)</p>
+                <p>Online-Teaser: Do 7.1. abends · ab Fr 8.1. wieder reguläre Beratung</p>
               </div>
               <!-- A way forward when no slot is free: the phone, and the email inquiry (lands in Odoo).
                    email-only: the dialog's video-call button would navigate back to /beratung (a loop). -->
