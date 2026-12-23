@@ -160,6 +160,15 @@
           <div v-if="consulting.state.step === 1">
             <h3 class="text-lg font-bold mb-4">Termin auswählen</h3>
             
+            <!-- Turn of the year 2026/27 (HP 2026-12-23): plain text, above the slots and the empty
+                 state alike (outside the v-if chain); hides itself from FRI 8.1. -->
+            <div v-if="showYearEndNote" class="mb-6 text-center text-neutral-700 space-y-1">
+              <p>Telefonische Beratung zwischen den Jahren, auf Anfrage per E-Mail:</p>
+              <p>Mi 30.12., 18–20 Uhr (Anfrage bis Mo 28.12.)</p>
+              <p>Di 5.1., 17–19 Uhr (Anfrage bis So 3.1.)</p>
+              <p>Online-Teaser: Do 7.1. abends · ab Mo 11.1. wieder reguläre Beratung</p>
+            </div>
+            
             <!-- Loading State -->
             <div v-if="consulting.isLoading.value" class="text-center py-8">
               <SfLoaderCircular size="lg" />
@@ -181,13 +190,6 @@
                 <p class="text-sm text-neutral-400 mt-2">
                   Zeitraum: {{ formatDateRange(consulting.startDate, consulting.endDate) }}
                 </p>
-              </div>
-              <!-- Turn of the year 2026/27 (HP 2026-12-23): plain text, hides itself from FRI 8.1. -->
-              <div v-if="showYearEndNote" class="mt-6 text-center text-neutral-700 space-y-1">
-                <p>Telefonische Beratung zwischen den Jahren, auf Anfrage per E-Mail:</p>
-                <p>Mi 30.12., 18–20 Uhr (Anfrage bis Mo 28.12.)</p>
-                <p>Di 5.1., 17–19 Uhr (Anfrage bis So 3.1.)</p>
-                <p>Online-Teaser: Do 7.1. abends · ab Fr 8.1. wieder reguläre Beratung</p>
               </div>
               <!-- A way forward when no slot is free: the phone, and the email inquiry (lands in Odoo).
                    email-only: the dialog's video-call button would navigate back to /beratung (a loop). -->
