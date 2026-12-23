@@ -175,11 +175,28 @@
             </div>
             
             <!-- No Slots -->
-            <div v-else-if="Object.keys(consulting.slotsByDate.value).length === 0" class="text-center py-8">
-              <p class="text-neutral-500">Keine freien Termine im gewählten Zeitraum.</p>
-              <p class="text-sm text-neutral-400 mt-2">
-                Zeitraum: {{ formatDateRange(consulting.startDate, consulting.endDate) }}
-              </p>
+            <div v-else-if="Object.keys(consulting.slotsByDate.value).length === 0" class="py-8">
+              <div class="text-center">
+                <p class="text-neutral-500">Keine freien Termine im gewählten Zeitraum.</p>
+                <p class="text-sm text-neutral-400 mt-2">
+                  Zeitraum: {{ formatDateRange(consulting.startDate, consulting.endDate) }}
+                </p>
+              </div>
+              <!-- Turn of the year 2026/27 (HP 2026-12-23): plain text, hides itself from FRI 8.1. -->
+              <div v-if="showYearEndNote" class="mt-6 text-center text-neutral-700 space-y-1">
+                <p>MI 30.12. 18:00–20:00 · DI 5.1. 17:00–19:00 <span class="text-neutral-500">(jeweils auf Anfrage per E-Mail)</span></p>
+                <p>Online-Teaser DO 7.1. abends</p>
+                <p>Reguläre Beratung wieder ab FR 8.1.</p>
+              </div>
+              <!-- A way forward when no slot is free: the email inquiry (lands in Odoo) and the phone -->
+              <div class="mt-8">
+                <ConsultingDialog
+                  :productRef="productRef"
+                  :domainCode="domainCode || 'dasei'"
+                  callPhone="+49 911 7808476"
+                  email="service@dasei.eu"
+                />
+              </div>
             </div>
             
             <!-- Slots by Date -->
@@ -594,6 +611,10 @@ const handleContactSubmit = async () => {
 }
 
 // Fetch slots on mount
+// The year-end note in the empty state (HP 2026-12-23) stops showing on FRI 2027-01-08,
+// when regular consulting windows are back.
+const showYearEndNote = computed(() => new Date() < new Date('2027-01-08T00:00:00+01:00'))
+
 onMounted(async () => {
   await consulting.fetchSlots()
 })
