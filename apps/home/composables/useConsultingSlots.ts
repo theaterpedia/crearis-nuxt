@@ -54,6 +54,7 @@ const BOOK_CONSULTING_SLOT_MUTATION = `
     $allowCancellation: Boolean
     $productSlug: String
     $domainCode: String
+    $ticketId: String
   ) {
     bookConsultingSlot(
       slotKey: $slotKey
@@ -65,6 +66,7 @@ const BOOK_CONSULTING_SLOT_MUTATION = `
       allowCancellation: $allowCancellation
       productSlug: $productSlug
       domainCode: $domainCode
+      ticketId: $ticketId
     ) {
       success
       meetingId
