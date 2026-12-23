@@ -188,9 +188,14 @@
                 <p>Online-Teaser DO 7.1. abends</p>
                 <p>Reguläre Beratung wieder ab FR 8.1.</p>
               </div>
-              <!-- A way forward when no slot is free: the email inquiry (lands in Odoo) and the phone -->
-              <div class="mt-8">
+              <!-- A way forward when no slot is free: the phone, and the email inquiry (lands in Odoo).
+                   email-only: the dialog's video-call button would navigate back to /beratung (a loop). -->
+              <p class="mt-6 text-center text-neutral-700">
+                Telefon: <a href="tel:+499117808476" class="underline">+49 911 7808476</a>
+              </p>
+              <div class="mt-6">
                 <ConsultingDialog
+                  variant="email-only"
                   :productRef="productRef"
                   :domainCode="domainCode || 'dasei'"
                   callPhone="+49 911 7808476"
