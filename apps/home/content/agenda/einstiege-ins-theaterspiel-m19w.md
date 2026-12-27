@@ -2,12 +2,12 @@
 navigation: false
 navigation_highlight: /ausbildung-theaterpaedagogik/einstiege
 shortcode: m19w
-heading: "**Einstiege ins Theaterspiel** München 13.6 - 7.12.2027 // Tageskursverlauf"
-date_start: 2027-06-13
+heading: "**Einstiege ins Theaterspiel** München 12.6 - 7.12.2027 // Tageskursverlauf"
+date_start: 2027-06-12
 end: 2027-12-07
 ctype: course
 tag: course
-description: Weiterbildung Theaterpädagogik - Kurs M19W München 13.6 - 7.12.2027 // Tageskursverlauf München
+description: Weiterbildung Theaterpädagogik - Kurs M19W München 12.6 - 7.12.2027 // Tageskursverlauf München
 title: Einstiege ins Theaterspiel
 cssclasses:
   - course
@@ -100,7 +100,7 @@ items:
   meta:
    locked: true
   summary:
-   events: [aa_65, a0_132, a4_110, a5_115, a1_145, a2_131, a3_120]
+   events: [aa_65, a0_142, a4_110, a5_115, a1_145, a2_131, a3_120]
    duration: "9 Monate"
    ue: 120
   ctype: slide_2cols
@@ -135,12 +135,12 @@ items:
   location: online (MS Teams, Link wird rechtzeitig zugeschickt)
   schedule: "DO 18:00-20:00 _online_"
   instructors: Hans Dönitz
- a0_132:
+ a0_142:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a0
-  tag: So., 13.6. ganztags + 1 Abend online
+  tag: Sa., 12.6. ganztags + 1 Abend online
   title: Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/v1676101506/dasei/700_dasei2022_I8A7903_cvtigl.jpg
@@ -150,53 +150,53 @@ items:
    - Einstiege ins Theaterspiel (Modul A)
    - Szenische Themenarbeit (Modul B)
    - Pädagogische Regie (Modul C)
-  date_start: "2027-06-13T09:30"
-  date_end: "2027-06-13T18:30"
+  date_start: "2027-06-12T09:00"
+  date_end: "2027-06-12T18:00"
   location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 _online_
-   SO 09:30-18:30
-  instructors: Cornelia Jung
+   SA 09:00-18:00
+  instructors: Hans Dönitz
  a4_110:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a4
-  tag: So., 27.6. ganztags + 2 Abende online
+  tag: So., 13.6. ganztags + 2 Abende online
   title: Präsentation einer Geschichte **Szenische Lesung**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400//v1676102664/dasei/einstiege.jpg
    caption: Theaterpädagogik A4
   body: |
    Du erarbeitest dir spezifische Techniken, die es dir ermöglichen, unmittelbar in verschiedene Rollen zu schlüpfen. Für das teilnehmende Publikum bringst du auf diese Weise die Magie einer Geschichte zum Vorschein und interagierst als Animationsfigur. Die durch sie vermittelten Erlebnissen, können zum Auftakt eines Theaterstücks werden.
-  date_start: "2027-06-27T09:30"
-  date_end: "2027-06-27T18:30"
+  date_start: "2027-06-13T09:30"
+  date_end: "2027-06-13T18:30"
   location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 online
    SO 09:30-18:30
    DI 18:00-21:00 online
-  instructors: Cornelia Jung
+  instructors: Kathrin Jung
  a5_115:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a5
-  tag: So., 18.7. ganztags + 2 Abende online
+  tag: So., 11.7. ganztags + 2 Abende online
   title: Stückentwicklung basierend auf Mitspieltheater **Figurenkarussell**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400//v1676100144/dasei/figurenkarussell.jpg
    caption: Theaterpädagogik A5
   body: |
    Mithilfe des Figurenkarussells animierst du das teilnehmende Publikum aktiv in das Bühnengeschehen einzusteigen. Mühelos und ohne Umschweife gelingt es so, Zuschauende zu Mitspielenden zu machen. Wurde eine Rolle von einem oder mehreren Teilnehmenden übernommen, dreht sich das Figurenkarussell zur nächsten Figur.
-  date_start: "2027-07-18T09:30"
-  date_end: "2027-07-18T18:30"
+  date_start: "2027-07-11T09:30"
+  date_end: "2027-07-11T18:30"
   location: "Schwanthalerstraße 91, 80336 München"
   schedule: |
    FR 18:00-20:00 online
    SO 09:30-18:30
    DI 18:00-21:00 online
-  instructors: Cornelia Jung
+  instructors: Kathrin Jung
  a1_145:
   meta:
    updated: 2026-11-30

@@ -148,7 +148,7 @@ items:
   instructors: Hans Dönitz
  a0_126:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a0
   tag: So., 18.4. ganztags + 1 Abend online
@@ -167,7 +167,7 @@ items:
   schedule: |
    FR 18:00-20:00 _online_
    SO 09:30-18:30
-  instructors: Kathrin Jung
+  instructors: Hans Dönitz
  a1_42:
   meta:
    updated: 2026-11-30

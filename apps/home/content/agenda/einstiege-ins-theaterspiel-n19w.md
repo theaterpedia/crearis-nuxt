@@ -2,12 +2,12 @@
 navigation: false
 navigation_highlight: /ausbildung-theaterpaedagogik/einstiege
 shortcode: n19w
-heading: "**Einstiege ins Theaterspiel** Nürnberg 12.6 - 14.12.2027 // Tageskursverlauf"
-date_start: 2027-06-12
+heading: "**Einstiege ins Theaterspiel** Nürnberg 13.6 - 14.12.2027 // Tageskursverlauf"
+date_start: 2027-06-13
 end: 2027-12-14
 ctype: course
 tag: course
-description: Weiterbildung Theaterpädagogik - Kurs N19W Nürnberg 12.6 - 14.12.2027 // Tageskursverlauf Nürnberg
+description: Weiterbildung Theaterpädagogik - Kurs N19W Nürnberg 13.6 - 14.12.2027 // Tageskursverlauf Nürnberg
 title: Einstiege ins Theaterspiel
 cssclasses:
   - course
@@ -100,7 +100,7 @@ items:
   meta:
    locked: true
   summary:
-   events: [aa_65, a0_142, a4_101, a5_139, a1_117, a2_103, a3_97]
+   events: [aa_65, a0_132, a4_101, a5_139, a1_117, a2_103, a3_97]
    duration: "9 Monate"
    ue: 120
   ctype: slide_2cols
@@ -135,12 +135,12 @@ items:
   location: online (MS Teams, Link wird rechtzeitig zugeschickt)
   schedule: "DO 18:00-20:00 _online_"
   instructors: Hans Dönitz
- a0_142:
+ a0_132:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a0
-  tag: Sa., 12.6. ganztags + 1 Abend online
+  tag: So., 13.6. ganztags + 1 Abend online
   title: Praxis, Theorie & Ausbildung bei DAS Ei **Basistag Theaterpädagogik**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/v1676101506/dasei/700_dasei2022_I8A7903_cvtigl.jpg
@@ -150,53 +150,53 @@ items:
    - Einstiege ins Theaterspiel (Modul A)
    - Szenische Themenarbeit (Modul B)
    - Pädagogische Regie (Modul C)
-  date_start: "2027-06-12T09:00"
-  date_end: "2027-06-12T18:00"
+  date_start: "2027-06-13T09:00"
+  date_end: "2027-06-13T18:00"
   location: "Kaiserstr. 177, 90763 Nürnberg/Fürth"
   schedule: |
    FR 18:00-20:00 _online_
-   SA 09:00-18:00
-  instructors: Cornelia Jung
+   SO 09:00-18:00
+  instructors: Hans Dönitz
  a4_101:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a4
-  tag: Sa., 26.6. ganztags + 2 Abende online
+  tag: Sa., 19.6. ganztags + 2 Abende online
   title: Präsentation einer Geschichte **Szenische Lesung**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400//v1676102664/dasei/einstiege.jpg
    caption: Theaterpädagogik A4
   body: |
    Du erarbeitest dir spezifische Techniken, die es dir ermöglichen, unmittelbar in verschiedene Rollen zu schlüpfen. Für das teilnehmende Publikum bringst du auf diese Weise die Magie einer Geschichte zum Vorschein und interagierst als Animationsfigur. Die durch sie vermittelten Erlebnissen, können zum Auftakt eines Theaterstücks werden.
-  date_start: "2027-06-26T09:00"
-  date_end: "2027-06-26T18:00"
+  date_start: "2027-06-19T09:00"
+  date_end: "2027-06-19T18:00"
   location: "Kaiserstr. 177, 90763 Nürnberg/Fürth"
   schedule: |
    FR 18:00-20:00 online
    SA 09:00-18:00
    DI 18:00-21:00 online
-  instructors: Cornelia Jung
+  instructors: Kathrin Jung
  a5_139:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a5
-  tag: Sa., 17.7. ganztags + 2 Abende online
+  tag: Sa., 10.7. ganztags + 2 Abende online
   title: Stückentwicklung basierend auf Mitspieltheater **Figurenkarussell**
   image: 
    url: https://res.cloudinary.com/little-papillon/image/upload/w_400//v1676100144/dasei/figurenkarussell.jpg
    caption: Theaterpädagogik A5
   body: |
    Mithilfe des Figurenkarussells animierst du das teilnehmende Publikum aktiv in das Bühnengeschehen einzusteigen. Mühelos und ohne Umschweife gelingt es so, Zuschauende zu Mitspielenden zu machen. Wurde eine Rolle von einem oder mehreren Teilnehmenden übernommen, dreht sich das Figurenkarussell zur nächsten Figur.
-  date_start: "2027-07-17T09:00"
-  date_end: "2027-07-17T18:00"
+  date_start: "2027-07-10T09:00"
+  date_end: "2027-07-10T18:00"
   location: "Kaiserstr. 177, 90763 Nürnberg/Fürth"
   schedule: |
    FR 18:00-20:00 online
    SA 09:00-18:00
    DI 18:00-21:00 online
-  instructors: Cornelia Jung
+  instructors: Kathrin Jung
  a1_117:
   meta:
    updated: 2026-11-30
@@ -239,7 +239,7 @@ items:
   instructors: Hans Dönitz
  a3_97:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a3
   tag: Sa., 11.12. bis So., 12.12. + 2 Abende online
@@ -249,15 +249,14 @@ items:
    caption: Theaterpädagogik A3
   body: |
    Nichts kann das Ganz-Auf-Sicht-Gestellt-Sein der Bühnensituation besser vorwegnehmen, als ein einfacher Raumlauf - Jene Übung, in der sich Teilnehmer mit einem konkreten Geh-Auftrag kreuz und quer durch den Raum bewegen. Ein gründliches Verstehen des Geschehens ist nicht nur hilfreich, um den Raumlauf ordentlich anleiten zu können, sondern eröffnet immer neue Einblicke auf das Agieren im Bühnenraum.
-  date_start: "2027-12-11T08:00"
+  date_start: "2027-12-11T09:30"
   date_end: "2027-12-12T15:00"
   location: "Kaiserstr. 177, 90763 Nürnberg/Fürth"
   schedule: |
    FR 18:00-20:00 _online_
    SA 09:30-18:30
    SO 09:00-15:00
-   DI 10.12 online 1
-   8:00-21:00
+   DI 18:00-21:00 online
   instructors: Hans Dönitz
 ---
 Einstiege ins Theaterspiel - Tageskursverlauf Nürnberg

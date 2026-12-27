@@ -258,7 +258,7 @@ items:
   instructors: Kathrin Jung
  a3_97:
   meta:
-   updated: 2026-11-30
+   updated: 2026-12-27
   ctype: event
   shortcode: a3
   tag: Sa., 11.12. bis So., 12.12. + 2 Abende online
@@ -268,15 +268,14 @@ items:
    caption: Theaterpädagogik A3
   body: |
    Nichts kann das Ganz-Auf-Sicht-Gestellt-Sein der Bühnensituation besser vorwegnehmen, als ein einfacher Raumlauf - Jene Übung, in der sich Teilnehmer mit einem konkreten Geh-Auftrag kreuz und quer durch den Raum bewegen. Ein gründliches Verstehen des Geschehens ist nicht nur hilfreich, um den Raumlauf ordentlich anleiten zu können, sondern eröffnet immer neue Einblicke auf das Agieren im Bühnenraum.
-  date_start: "2027-12-11T08:00"
+  date_start: "2027-12-11T09:30"
   date_end: "2027-12-12T15:00"
   location: "Kaiserstr. 177, 90763 Nürnberg/Fürth"
   schedule: |
    FR 18:00-20:00 _online_
    SA 09:30-18:30
    SO 09:00-15:00
-   DI 10.12 online 1
-   8:00-21:00
+   DI 18:00-21:00 online
   instructors: Hans Dönitz
 ---
 Einstiege ins Theaterspiel - Blockseminarverlauf Nürnberg & Burgstallmühle
