@@ -10,7 +10,7 @@ date: 2026-12-27
 blog: Aktuelles
 image:
   alt: Cornelia Jung
-  src: "https://res.cloudinary.com/little-papillon/image/upload/c_crop,g_north_west,h_900,w_1050,x_200,y_30/c_scale,w_710/v1594667214/dasei/mit_theater_grenzen_bewegen_cajbv4.png"
+  src: "https://dasei.eu/images/blog/cornelia_jung_16x9.jpg"
 hero:
   height: medium
   img_tmp_align_y: center
@@ -18,7 +18,7 @@ hero:
 ---
 > [!data-hero] ## **Cornelia Jung verabschiedet sich aus der Kursleitung** Ein Platzwechsel innerhalb des Eis
 >
-> ![Cornelia Jung](https://res.cloudinary.com/little-papillon/image/upload/c_crop,g_north_west,h_900,w_1050,x_200,y_30/c_scale,w_710/v1594667214/dasei/mit_theater_grenzen_bewegen_cajbv4.png)
+> ![Cornelia Jung](https://dasei.eu/images/blog/cornelia_jung_16x9.jpg)
 
 <!-- PUBLISH-FROM-HERE -->
 
